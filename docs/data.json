@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28T05:59:42.056239+00:00",
-  "count": 7060,
+  "updated_at": "2026-11-28T16:37:58.796220+00:00",
+  "count": 7061,
   "items": [
     {
       "title": "The Hunger Games: Sunrise on the Reaping (2026)",
@@ -31368,6 +31368,24 @@
       "source": "AniList"
     },
     {
+      "title": "Waiting for You at the End of the Runway",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx177033-Px3rMqsywyW9.jpg",
+      "link": "https://anilist.co/manga/177033",
+      "date": "2026-11-28T13:36:04+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "Looking for the Perfect Fit",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx99735-LhqsK2VUwFxH.jpg",
+      "link": "https://anilist.co/manga/99735",
+      "date": "2026-11-28T14:27:08+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "A Man and His Cat",
       "category": "Manga",
       "rating": null,
@@ -42441,7 +42459,7 @@
       "title": "Getting a Rise Out of My Moody Childhood Friend",
       "category": "Manga",
       "rating": null,
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx196015-fnIC7b3FnPLi.png",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx196015-uhK6e1dBqepx.jpg",
       "link": "https://anilist.co/manga/196015",
       "date": "2025-12-10T10:50:44+00:00",
       "source": "AniList"
@@ -43560,15 +43578,6 @@
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx180549-4O4pP0q4AARE.jpg",
       "link": "https://anilist.co/manga/180549",
       "date": "2026-11-18T08:44:52+00:00",
-      "source": "AniList"
-    },
-    {
-      "title": "Waiting for You at the End of the Runway",
-      "category": "Manga",
-      "rating": null,
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx177033-Px3rMqsywyW9.jpg",
-      "link": "https://anilist.co/manga/177033",
-      "date": "2026-11-18T08:45:15+00:00",
       "source": "AniList"
     },
     {
@@ -62925,7 +62934,7 @@
       "title": "Cheat On Me, if You Can",
       "category": "Asian Drama",
       "rating": null,
-      "cover": "https://i.mydramalist.com/BNk5b_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/58595-when-the-wind-blows-and-dies",
       "date": null,
       "source": "MyDramaList"
