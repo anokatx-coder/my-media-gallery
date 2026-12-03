@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T13:33:02.924263+00:00",
-  "count": 7069,
+  "updated_at": "2026-12-03T17:48:54.475424+00:00",
+  "count": 7071,
   "items": [
     {
       "title": "The Hunger Games: Sunrise on the Reaping (2026)",
@@ -18386,7 +18386,7 @@
       "rating": 4.0,
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx162018-IzEVLwtPXQGa.jpg",
       "link": "https://anilist.co/manga/162018",
-      "date": "2025-02-28T15:14:38+00:00",
+      "date": "2026-12-03T11:29:39+00:00",
       "source": "AniList"
     },
     {
@@ -19556,7 +19556,7 @@
       "rating": 4.5,
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx170097-yK6dnug8n36m.jpg",
       "link": "https://anilist.co/manga/170097",
-      "date": "2026-05-06T11:23:57+00:00",
+      "date": "2026-12-03T11:29:53+00:00",
       "source": "AniList"
     },
     {
@@ -22346,7 +22346,7 @@
       "rating": 3.5,
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx112944-e5i0sgG8lETv.jpg",
       "link": "https://anilist.co/manga/112944",
-      "date": "2024-11-25T14:23:30+00:00",
+      "date": "2026-12-03T11:30:42+00:00",
       "source": "AniList"
     },
     {
@@ -31350,6 +31350,15 @@
       "source": "AniList"
     },
     {
+      "title": "The Lion Dances With a Loved One",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx173241-oUX1vR566L4N.jpg",
+      "link": "https://anilist.co/manga/173241",
+      "date": "2026-12-03T13:53:18+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "The Arrival of Spring and Love",
       "category": "Manga",
       "rating": 3.5,
@@ -31422,12 +31431,30 @@
       "source": "AniList"
     },
     {
+      "title": "Crybaby Love Song",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx215858-qSPmKsZ7wLQU.jpg",
+      "link": "https://anilist.co/manga/215858",
+      "date": "2026-12-03T13:01:48+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "Drawn to the Fire",
       "category": "Manga",
       "rating": 3.5,
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx210838-1GKBfvESC30g.jpg",
       "link": "https://anilist.co/manga/210838",
       "date": "2026-12-02T12:33:42+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "Hit Me Hard With Desire",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx189016-PgE3SNdee1zY.jpg",
+      "link": "https://anilist.co/manga/189016",
+      "date": "2026-12-03T13:28:02+00:00",
       "source": "AniList"
     },
     {
@@ -43590,15 +43617,6 @@
       "source": "AniList"
     },
     {
-      "title": "The Lion Dances With a Loved One",
-      "category": "Manga",
-      "rating": null,
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx173241-oUX1vR566L4N.jpg",
-      "link": "https://anilist.co/manga/173241",
-      "date": "2026-11-15T10:27:42+00:00",
-      "source": "AniList"
-    },
-    {
       "title": "The God and the Flightless Messenger",
       "category": "Manga",
       "rating": null,
@@ -43653,21 +43671,21 @@
       "source": "AniList"
     },
     {
-      "title": "Crybaby Love Song",
-      "category": "Manga",
-      "rating": null,
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx215858-qSPmKsZ7wLQU.jpg",
-      "link": "https://anilist.co/manga/215858",
-      "date": "2026-12-02T10:08:38+00:00",
-      "source": "AniList"
-    },
-    {
       "title": "Window to Window",
       "category": "Manga",
       "rating": null,
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx98535-aBfcNnd2xW4m.jpg",
       "link": "https://anilist.co/manga/98535",
       "date": "2026-12-02T10:25:48+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "Katakoi Lamp",
+      "category": "Manga",
+      "rating": null,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx131448-KN0lwlAcDdPn.jpg",
+      "link": "https://anilist.co/manga/131448",
+      "date": "2026-12-03T11:29:25+00:00",
       "source": "AniList"
     },
     {
