@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T10:08:35.906942+00:00",
-  "count": 7071,
+  "updated_at": "2026-12-04T20:17:50.312346+00:00",
+  "count": 7072,
   "items": [
     {
       "title": "The Hunger Games: Sunrise on the Reaping (2026)",
@@ -12495,6 +12495,15 @@
       "source": "AniList"
     },
     {
+      "title": "For Last Call I'd Like To Order Her, Please -Being Courted By An Admiring Patron-",
+      "category": "Manga",
+      "rating": null,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx146261-osaYXTESlp9k.jpg",
+      "link": "https://anilist.co/manga/146261",
+      "date": "2026-12-04T13:49:02+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "Couturiere to Akai Ito",
       "category": "Manga",
       "rating": 4.0,
@@ -20493,6 +20502,15 @@
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx141951-6Jhp5Bg9jpz8.jpg",
       "link": "https://anilist.co/manga/141951",
       "date": "2024-06-01T22:57:15+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "Ai da Nante Iwanai kara",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx172038-QI7kofiH4fop.jpg",
+      "link": "https://anilist.co/manga/172038",
+      "date": "2026-12-04T17:41:58+00:00",
       "source": "AniList"
     },
     {
@@ -43689,6 +43707,15 @@
       "source": "AniList"
     },
     {
+      "title": "Onajide wa Irarenai kara",
+      "category": "Manga",
+      "rating": null,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx184643-IdcPVbPXiREg.jpg",
+      "link": "https://anilist.co/manga/184643",
+      "date": "2026-12-04T17:43:16+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "Glasses With a Chance of Delinquent",
       "category": "Manga",
       "rating": 4.5,
@@ -55533,15 +55560,6 @@
       "source": "AniList"
     },
     {
-      "title": "For Last Call I'd Like To Order Her, Please -Being Courted By An Admiring Patron-",
-      "category": "Manga",
-      "rating": null,
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx146261-osaYXTESlp9k.jpg",
-      "link": "https://anilist.co/manga/146261",
-      "date": "2025-02-06T22:00:45+00:00",
-      "source": "AniList"
-    },
-    {
       "title": "Freeter ga Jimini Isekai Teni suru",
       "category": "Manga",
       "rating": null,
@@ -56637,15 +56655,6 @@
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx174790-7wZ1sDAhcofd.jpg",
       "link": "https://anilist.co/manga/174790",
       "date": "2025-04-29T13:28:27+00:00",
-      "source": "AniList"
-    },
-    {
-      "title": "Ai da Nante Iwanai kara",
-      "category": "Manga",
-      "rating": null,
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx172038-QI7kofiH4fop.jpg",
-      "link": "https://anilist.co/manga/172038",
-      "date": "2024-12-17T13:17:25+00:00",
       "source": "AniList"
     },
     {
@@ -62376,7 +62385,7 @@
       "title": "Peninsula",
       "category": "Asian Drama",
       "rating": 3.8,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/YYrzBo_4c.jpg?v=1",
       "link": "https://mydramalist.com/32646-peninsula",
       "date": null,
       "source": "MyDramaList"
