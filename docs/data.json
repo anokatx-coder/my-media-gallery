@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T05:45:47.531139+00:00",
+  "updated_at": "2026-12-05T16:49:33.644226+00:00",
   "count": 7072,
   "items": [
     {
@@ -30324,6 +30324,15 @@
       "source": "AniList"
     },
     {
+      "title": "Densetsu no Yankee wa Elite Salaryman!?",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx208550-C0EPVkGfwkZt.jpg",
+      "link": "https://anilist.co/manga/208550",
+      "date": "2026-12-05T15:07:22+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "Don't Say You Love Me!",
       "category": "Manga",
       "rating": 3.5,
@@ -43182,15 +43191,6 @@
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx114585-1kVvAsh5FNdN.png",
       "link": "https://anilist.co/manga/114585",
       "date": "2026-05-24T13:59:51+00:00",
-      "source": "AniList"
-    },
-    {
-      "title": "Densetsu no Yankee wa Elite Salaryman!?",
-      "category": "Manga",
-      "rating": null,
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx208550-C0EPVkGfwkZt.jpg",
-      "link": "https://anilist.co/manga/208550",
-      "date": "2026-05-25T14:23:03+00:00",
       "source": "AniList"
     },
     {
@@ -62232,7 +62232,7 @@
       "title": "My Secret Terrius",
       "category": "Asian Drama",
       "rating": 4.5,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/egd3Ec.jpg?v=1",
       "link": "https://mydramalist.com/27703-terius-behind-me",
       "date": null,
       "source": "MyDramaList"
