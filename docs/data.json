@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T16:49:33.644226+00:00",
-  "count": 7072,
+  "updated_at": "2026-12-06T01:28:43.564007+00:00",
+  "count": 7073,
   "items": [
     {
       "title": "The Hunger Games: Sunrise on the Reaping (2026)",
@@ -13407,7 +13407,7 @@
       "title": "Zenbu Ore no Mono",
       "category": "Manga",
       "rating": 3.5,
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/2809.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx32809-T9o0FUSt8mOg.jpg",
       "link": "https://anilist.co/manga/32809",
       "date": "2023-05-31T14:46:43+00:00",
       "source": "AniList"
@@ -31242,6 +31242,15 @@
       "source": "AniList"
     },
     {
+      "title": "good bye Mr.TOP",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx197367-3JFdM2iqUKqg.jpg",
+      "link": "https://anilist.co/manga/197367",
+      "date": "2026-12-05T23:00:12+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "Revival Blue",
       "category": "Manga",
       "rating": 4.0,
@@ -31482,6 +31491,15 @@
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx189016-PgE3SNdee1zY.jpg",
       "link": "https://anilist.co/manga/189016",
       "date": "2026-12-03T13:28:02+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "I see you",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx161502-iJOEmaUDxoeV.png",
+      "link": "https://anilist.co/manga/161502",
+      "date": "2026-12-05T23:40:54+00:00",
       "source": "AniList"
     },
     {
@@ -43482,15 +43500,6 @@
       "source": "AniList"
     },
     {
-      "title": "good bye Mr.TOP",
-      "category": "Manga",
-      "rating": null,
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx197367-3JFdM2iqUKqg.jpg",
-      "link": "https://anilist.co/manga/197367",
-      "date": "2026-10-06T11:19:24+00:00",
-      "source": "AniList"
-    },
-    {
       "title": "Good Morning Sunshine",
       "category": "Manga",
       "rating": null,
@@ -51405,7 +51414,7 @@
       "title": "Zenbu Ore no Mono",
       "category": "Manga",
       "rating": 3.5,
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/2809.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx32809-T9o0FUSt8mOg.jpg",
       "link": "https://anilist.co/manga/32809",
       "date": "2023-05-31T14:46:43+00:00",
       "source": "AniList"
@@ -54890,7 +54899,7 @@
       "rating": null,
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx105011-DxP8LvUSfRiJ.jpg",
       "link": "https://anilist.co/manga/105011",
-      "date": "2026-11-05T11:46:06+00:00",
+      "date": "2026-12-05T22:30:18+00:00",
       "source": "AniList"
     },
     {
