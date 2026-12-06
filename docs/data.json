@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T12:53:57.247374+00:00",
-  "count": 7075,
+  "updated_at": "2026-12-06T22:39:46.632414+00:00",
+  "count": 7078,
   "items": [
     {
       "title": "The Hunger Games: Sunrise on the Reaping (2026)",
@@ -30711,6 +30711,15 @@
       "source": "AniList"
     },
     {
+      "title": "Ghostdog",
+      "category": "Manga",
+      "rating": 4.0,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx207288-k4P2knsiHIBf.jpg",
+      "link": "https://anilist.co/manga/207288",
+      "date": "2026-12-06T12:59:49+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "Koi Jigoku de Matsu",
       "category": "Manga",
       "rating": 4.0,
@@ -31509,6 +31518,33 @@
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx161502-iJOEmaUDxoeV.png",
       "link": "https://anilist.co/manga/161502",
       "date": "2026-12-05T23:40:54+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "MISAKI'S SECRET",
+      "category": "Manga",
+      "rating": 4.0,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx182809-Bz2vuOyNWe4n.jpg",
+      "link": "https://anilist.co/manga/182809",
+      "date": "2026-12-06T14:18:04+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "A Friendship Gone Too Far",
+      "category": "Manga",
+      "rating": 4.0,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx137074-y2mlhSwyaoR3.jpg",
+      "link": "https://anilist.co/manga/137074",
+      "date": "2026-12-06T15:18:13+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "The Love You'd Least Expect",
+      "category": "Manga",
+      "rating": 4.0,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx123639-eBIdfJu88ijx.png",
+      "link": "https://anilist.co/manga/123639",
+      "date": "2026-12-06T15:35:30+00:00",
       "source": "AniList"
     },
     {
@@ -43677,15 +43713,6 @@
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx212968-oTOi5ulCBXm0.jpg",
       "link": "https://anilist.co/manga/212968",
       "date": "2026-11-25T12:29:00+00:00",
-      "source": "AniList"
-    },
-    {
-      "title": "My One-Sided Love",
-      "category": "Manga",
-      "rating": null,
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx197484-Ra6SGtDbbBy4.jpg",
-      "link": "https://anilist.co/manga/197484",
-      "date": "2026-12-06T10:46:27+00:00",
       "source": "AniList"
     },
     {
@@ -58584,15 +58611,6 @@
       "source": "AniList"
     },
     {
-      "title": "Ghostdog",
-      "category": "Manga",
-      "rating": null,
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx207288-k4P2knsiHIBf.jpg",
-      "link": "https://anilist.co/manga/207288",
-      "date": "2026-12-06T12:46:56+00:00",
-      "source": "AniList"
-    },
-    {
       "title": "Rock and Roll",
       "category": "Manga",
       "rating": null,
@@ -58815,6 +58833,15 @@
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx206887-XmolgAW52WSv.png",
       "link": "https://anilist.co/manga/206887",
       "date": "2026-11-26T12:24:21+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "My One-Sided Love",
+      "category": "Manga",
+      "rating": null,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx197484-Ra6SGtDbbBy4.jpg",
+      "link": "https://anilist.co/manga/197484",
+      "date": "2026-12-06T13:33:58+00:00",
       "source": "AniList"
     },
     {
@@ -63384,7 +63411,7 @@
       "title": "One Day Off",
       "category": "Asian Drama",
       "rating": null,
-      "cover": "https://i.mydramalist.com/pdBK8n_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/738123-park-ha-kyung-travel-diary",
       "date": null,
       "source": "MyDramaList"
