@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T09:31:55.948173+00:00",
-  "count": 7081,
+  "updated_at": "2026-12-08T23:03:50.309023+00:00",
+  "count": 7082,
   "items": [
     {
       "title": "The Hunger Games: Sunrise on the Reaping (2026)",
@@ -31584,6 +31584,15 @@
       "source": "AniList"
     },
     {
+      "title": "Natsu Hate no Unknown",
+      "category": "Manga",
+      "rating": 4.0,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx198116-szob8GbQJD0X.jpg",
+      "link": "https://anilist.co/manga/198116",
+      "date": "2026-12-08T16:17:18+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "A Man and His Cat",
       "category": "Manga",
       "rating": null,
@@ -61503,7 +61512,7 @@
       "title": "Another Miss Oh",
       "category": "Asian Drama",
       "rating": 4.0,
-      "cover": "https://i.mydramalist.com/jyRRzc.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/16611-another-miss-oh",
       "date": null,
       "source": "MyDramaList"
