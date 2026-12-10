@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T09:10:40.509255+00:00",
-  "count": 7082,
+  "updated_at": "2026-12-10T02:15:00.180901+00:00",
+  "count": 7085,
   "items": [
     {
       "title": "The Hunger Games: Sunrise on the Reaping (2026)",
@@ -31530,6 +31530,15 @@
       "source": "AniList"
     },
     {
+      "title": "Loved Circus",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx87391-O90hUkMrXy5b.jpg",
+      "link": "https://anilist.co/manga/87391",
+      "date": "2026-12-09T13:52:17+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "MISAKI'S SECRET",
       "category": "Manga",
       "rating": 4.0,
@@ -31590,6 +31599,15 @@
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx198116-szob8GbQJD0X.jpg",
       "link": "https://anilist.co/manga/198116",
       "date": "2026-12-08T16:17:18+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "Teacher's Secret Love",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/36795.jpg",
+      "link": "https://anilist.co/manga/66795",
+      "date": "2026-12-09T15:01:29+00:00",
       "source": "AniList"
     },
     {
@@ -43788,12 +43806,21 @@
       "source": "AniList"
     },
     {
-      "title": "Loved Circus",
+      "title": "The Comic Artist and the Voice Actor",
       "category": "Manga",
       "rating": null,
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx87391-O90hUkMrXy5b.jpg",
-      "link": "https://anilist.co/manga/87391",
-      "date": "2026-12-06T10:47:21+00:00",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx213400-j0GpA7RoRDmZ.png",
+      "link": "https://anilist.co/manga/213400",
+      "date": "2026-12-09T11:18:38+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "Shoutotsu! ★★ Sakusen",
+      "category": "Manga",
+      "rating": null,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx109130-oKKQcDTUmRdI.jpg",
+      "link": "https://anilist.co/manga/109130",
+      "date": "2026-12-09T11:19:39+00:00",
       "source": "AniList"
     },
     {
@@ -56330,7 +56357,7 @@
       "rating": null,
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx161493-5dGX9bAWYXtA.jpg",
       "link": "https://anilist.co/manga/161493",
-      "date": "2026-11-25T15:08:12+00:00",
+      "date": "2026-12-09T12:51:45+00:00",
       "source": "AniList"
     },
     {
@@ -61485,7 +61512,7 @@
       "title": "Agency",
       "category": "Asian Drama",
       "rating": 4.2,
-      "cover": "https://i.mydramalist.com/pEK1y_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/723665-advertising-agency",
       "date": null,
       "source": "MyDramaList"
@@ -61719,7 +61746,7 @@
       "title": "Contrast",
       "category": "Asian Drama",
       "rating": 4.0,
-      "cover": "https://i.mydramalist.com/Lw0goL_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/805872-contrast",
       "date": null,
       "source": "MyDramaList"
@@ -61809,7 +61836,7 @@
       "title": "Divorce Attorney Shin",
       "category": "Asian Drama",
       "rating": 4.0,
-      "cover": "https://i.mydramalist.com/2wrWE2_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/720931-sacred-divorce",
       "date": null,
       "source": "MyDramaList"
@@ -62124,7 +62151,7 @@
       "title": "Love Is a Poison",
       "category": "Asian Drama",
       "rating": 4.2,
-      "cover": "https://i.mydramalist.com/wJ36AJ_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/774029-doku-koi-doku-mo-sugireba-koi-to-naru",
       "date": null,
       "source": "MyDramaList"
@@ -62529,7 +62556,7 @@
       "title": "Queenmaker",
       "category": "Asian Drama",
       "rating": 4.2,
-      "cover": "https://i.mydramalist.com/pddEzn_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/76695-queen-maker",
       "date": null,
       "source": "MyDramaList"
@@ -62610,7 +62637,7 @@
       "title": "Run On",
       "category": "Asian Drama",
       "rating": 4.5,
-      "cover": "https://i.mydramalist.com/B5OKq_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/58651-run-on",
       "date": null,
       "source": "MyDramaList"
@@ -63456,7 +63483,7 @@
       "title": "Only Just Married",
       "category": "Asian Drama",
       "rating": null,
-      "cover": "https://i.mydramalist.com/jPE6O_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/708739-konin-todoke-nihan-wo-oshita-dakedesuga",
       "date": null,
       "source": "MyDramaList"
@@ -63546,7 +63573,7 @@
       "title": "The Secret Romantic Guesthouse",
       "category": "Asian Drama",
       "rating": null,
-      "cover": "https://i.mydramalist.com/E55le0_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/731175-flower-scholars-love-story",
       "date": null,
       "source": "MyDramaList"
@@ -63636,7 +63663,7 @@
       "title": "Youth of May",
       "category": "Asian Drama",
       "rating": null,
-      "cover": "https://i.mydramalist.com/dNO1d_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/74275-youth-of-may",
       "date": null,
       "source": "MyDramaList"
@@ -63726,7 +63753,7 @@
       "title": "Tomorrow",
       "category": "Asian Drama",
       "rating": null,
-      "cover": "https://i.mydramalist.com/qjBQ2_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/695963-tomorrow",
       "date": null,
       "source": "MyDramaList"
