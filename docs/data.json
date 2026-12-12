@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T05:02:48.490073+00:00",
-  "count": 7090,
+  "updated_at": "2026-12-12T23:42:00.742536+00:00",
+  "count": 7093,
   "items": [
     {
       "title": "The Hunger Games: Sunrise on the Reaping (2026)",
@@ -31656,6 +31656,24 @@
       "source": "AniList"
     },
     {
+      "title": "Fire of Love",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/5127.jpg",
+      "link": "https://anilist.co/manga/35127",
+      "date": "2026-12-12T14:39:23+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "The Sanctuary of a Sweet Evil Spirit",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/12575.jpg",
+      "link": "https://anilist.co/manga/42575",
+      "date": "2026-12-12T20:27:07+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "A Man and His Cat",
       "category": "Manga",
       "rating": null,
@@ -58886,7 +58904,7 @@
       "rating": null,
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx216968-pRUOxbPM0zPK.jpg",
       "link": "https://anilist.co/manga/216968",
-      "date": "2026-11-27T23:20:46+00:00",
+      "date": "2026-12-12T20:33:34+00:00",
       "source": "AniList"
     },
     {
@@ -63035,6 +63053,15 @@
       "rating": 4.2,
       "cover": "https://i.mydramalist.com/ROOPo_4c.jpg?v=1",
       "link": "https://mydramalist.com/695149-twenty-five-twenty-one",
+      "date": null,
+      "source": "MyDramaList"
+    },
+    {
+      "title": "Twisted Tie",
+      "category": "Asian Drama",
+      "rating": 3.5,
+      "cover": "https://i.mydramalist.com/bveWQx_4c.jpg?v=1",
+      "link": "https://mydramalist.com/811590-twisted-tie",
       "date": null,
       "source": "MyDramaList"
     },
