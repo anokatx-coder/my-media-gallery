@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T10:01:29.826115+00:00",
-  "count": 7088,
+  "updated_at": "2026-12-12T05:02:48.490073+00:00",
+  "count": 7090,
   "items": [
     {
       "title": "The Hunger Games: Sunrise on the Reaping (2026)",
@@ -5646,7 +5646,7 @@
       "source": "AniList"
     },
     {
-      "title": "Just One Kiss",
+      "title": "JUST ONE KISS",
       "category": "Manga",
       "rating": 4.5,
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx105912-ifEUHlIUOKoc.jpg",
@@ -29136,6 +29136,15 @@
       "source": "AniList"
     },
     {
+      "title": "That Secretive S.O.B.",
+      "category": "Manga",
+      "rating": 4.0,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx205473-86HIf06zJN5i.jpg",
+      "link": "https://anilist.co/manga/205473",
+      "date": "2026-12-11T23:53:51+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "Futari no Shiawase na Seiryaku Kekkon",
       "category": "Manga",
       "rating": 3.5,
@@ -31626,6 +31635,24 @@
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/36081.jpg",
       "link": "https://anilist.co/manga/66081",
       "date": "2026-12-10T14:23:24+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "Sono Otoko, Goyoujin",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/28551.jpg",
+      "link": "https://anilist.co/manga/58551",
+      "date": "2026-12-11T14:19:37+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "Toubou Kinshi!",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx60983-c8gWAJAP92n4.jpg",
+      "link": "https://anilist.co/manga/60983",
+      "date": "2026-12-11T23:36:04+00:00",
       "source": "AniList"
     },
     {
@@ -58395,15 +58422,6 @@
       "source": "AniList"
     },
     {
-      "title": "That Secretive S.O.B.",
-      "category": "Manga",
-      "rating": null,
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx205473-86HIf06zJN5i.jpg",
-      "link": "https://anilist.co/manga/205473",
-      "date": "2026-03-11T14:02:55+00:00",
-      "source": "AniList"
-    },
-    {
       "title": "Ame to Tsuchi",
       "category": "Manga",
       "rating": null,
@@ -58922,7 +58940,7 @@
       "rating": null,
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx206887-XmolgAW52WSv.png",
       "link": "https://anilist.co/manga/206887",
-      "date": "2026-11-26T12:24:21+00:00",
+      "date": "2026-12-11T23:58:37+00:00",
       "source": "AniList"
     },
     {
