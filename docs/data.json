@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T11:20:22.097796+00:00",
+  "updated_at": "2026-12-14T03:08:46.555451+00:00",
   "count": 7093,
   "items": [
     {
@@ -17436,7 +17436,7 @@
       "source": "AniList"
     },
     {
-      "title": "Koizumi-sensei wa Midasaretakunai",
+      "title": "Mr. Koizumi Doesn't Want to Be Disturbed",
       "category": "Manga",
       "rating": 4.0,
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx162022-cN6l4bJi1DoO.jpg",
@@ -31314,6 +31314,15 @@
       "source": "AniList"
     },
     {
+      "title": "Synesthesia",
+      "category": "Manga",
+      "rating": 4.0,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx216701-pHLLTHoLETai.jpg",
+      "link": "https://anilist.co/manga/216701",
+      "date": "2026-12-13T13:39:10+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "My Engagement to an Omega-Hating Alpha",
       "category": "Manga",
       "rating": 3.5,
@@ -43704,15 +43713,6 @@
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx205333-T0T8yMlrXRwV.jpg",
       "link": "https://anilist.co/manga/205333",
       "date": "2026-10-24T11:06:51+00:00",
-      "source": "AniList"
-    },
-    {
-      "title": "Synesthesia",
-      "category": "Manga",
-      "rating": null,
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx216701-pHLLTHoLETai.jpg",
-      "link": "https://anilist.co/manga/216701",
-      "date": "2026-10-27T07:00:23+00:00",
       "source": "AniList"
     },
     {
@@ -62286,7 +62286,7 @@
       "title": "Melo Movie",
       "category": "Asian Drama",
       "rating": 4.0,
-      "cover": "https://i.mydramalist.com/YYlemA_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/758615-melo-movie",
       "date": null,
       "source": "MyDramaList"
