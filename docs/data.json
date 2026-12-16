@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-15T18:02:49.456685+00:00",
-  "count": 7093,
+  "updated_at": "2026-12-16T09:08:48.596819+00:00",
+  "count": 7095,
   "items": [
+    {
+      "title": "Clarita (2019)",
+      "category": "Movie",
+      "rating": 3.0,
+      "cover": "https://a.ltrbxd.com/resized/film-poster/5/3/5/4/4/9/535449-clarita-0-600-0-900-crop.jpg?v=a4bc9672df",
+      "link": "https://letterboxd.com/anokatx/film/clarita/",
+      "date": "2026-12-16T00:00:00+00:00",
+      "source": "Letterboxd"
+    },
+    {
+      "title": "Pwera Usog (2017)",
+      "category": "Movie",
+      "rating": 3.0,
+      "cover": "https://a.ltrbxd.com/resized/film-poster/3/7/8/2/3/9/378239-pwera-usog-0-600-0-900-crop.jpg?v=f2e554af77",
+      "link": "https://letterboxd.com/anokatx/film/pwera-usog/",
+      "date": "2026-12-16T00:00:00+00:00",
+      "source": "Letterboxd"
+    },
     {
       "title": "The Hunger Games: Sunrise on the Reaping (2026)",
       "category": "Movie",
@@ -432,24 +450,6 @@
       "cover": "https://a.ltrbxd.com/resized/film-poster/9/5/8/1/0/0/958100-frankenstein-2025-0-600-0-900-crop.jpg?v=49a1ca2305",
       "link": "https://letterboxd.com/anokatx/film/frankenstein-2025/",
       "date": "2025-11-09T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "No Other Choice (2025)",
-      "category": "Movie",
-      "rating": 4.5,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/5/6/5/9/5/2/565952-no-other-choice-2025-0-600-0-900-crop.jpg?v=87ef42b9f5",
-      "link": "https://letterboxd.com/anokatx/film/no-other-choice-2025/",
-      "date": "2025-11-02T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Companion (2025)",
-      "category": "Movie",
-      "rating": 3.5,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/9/7/7/1/7/2/977172-companion-2025-0-600-0-900-crop.jpg?v=66c5c946ec",
-      "link": "https://letterboxd.com/anokatx/film/companion-2025/",
-      "date": "2025-11-02T00:00:00+00:00",
       "source": "Letterboxd"
     },
     {
@@ -1485,6 +1485,24 @@
       "cover": "https://image.tmdb.org/t/p/w500/1EwNyiiNFd863H4e8nWEzutnZD7.jpg",
       "link": "https://boxd.it/bt899V",
       "date": "2025-10-24T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "Companion (2025)",
+      "category": "Movie",
+      "rating": 3.5,
+      "cover": "https://image.tmdb.org/t/p/w500/oCoTgC3UyWGfyQ9thE10ulWR7bn.jpg",
+      "link": "https://boxd.it/bz7Hbt",
+      "date": "2025-11-02T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "No Other Choice (2025)",
+      "category": "Movie",
+      "rating": 4.5,
+      "cover": "https://image.tmdb.org/t/p/w500/sBpxTGLzKnvPSVtL5yQYpSxvKEb.jpg",
+      "link": "https://boxd.it/bzJDOR",
+      "date": "2025-11-02T00:00:00+00:00",
       "source": "Letterboxd (export)"
     },
     {
@@ -31530,6 +31548,15 @@
       "source": "AniList"
     },
     {
+      "title": "Katakoi Lamp",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx131448-KN0lwlAcDdPn.jpg",
+      "link": "https://anilist.co/manga/131448",
+      "date": "2026-12-15T20:23:50+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "Hit Me Hard With Desire",
       "category": "Manga",
       "rating": 3.5,
@@ -43830,15 +43857,6 @@
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx98535-aBfcNnd2xW4m.jpg",
       "link": "https://anilist.co/manga/98535",
       "date": "2026-12-02T10:25:48+00:00",
-      "source": "AniList"
-    },
-    {
-      "title": "Katakoi Lamp",
-      "category": "Manga",
-      "rating": null,
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx131448-KN0lwlAcDdPn.jpg",
-      "link": "https://anilist.co/manga/131448",
-      "date": "2026-12-03T11:29:25+00:00",
       "source": "AniList"
     },
     {
@@ -61512,7 +61530,7 @@
       "title": "The WONDERfools",
       "category": "Asian Drama",
       "rating": null,
-      "cover": "https://i.mydramalist.com/l0m8bJ_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/768853-the-b-team",
       "date": null,
       "source": "MyDramaList"
@@ -63051,7 +63069,7 @@
       "title": "Twenty Five Twenty One",
       "category": "Asian Drama",
       "rating": 4.2,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/ROOPo_4c.jpg?v=1",
       "link": "https://mydramalist.com/695149-twenty-five-twenty-one",
       "date": null,
       "source": "MyDramaList"
@@ -63402,7 +63420,7 @@
       "title": "Love Scout",
       "category": "Asian Drama",
       "rating": null,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/nOJQw6_4c.jpg?v=1",
       "link": "https://mydramalist.com/756733-greetings",
       "date": null,
       "source": "MyDramaList"
