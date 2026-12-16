@@ -1,457 +1,7 @@
 {
-  "updated_at": "2026-12-16T09:08:48.596819+00:00",
-  "count": 7095,
+  "updated_at": "2026-12-16T20:46:35.834366+00:00",
+  "count": 7086,
   "items": [
-    {
-      "title": "Clarita (2019)",
-      "category": "Movie",
-      "rating": 3.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/5/3/5/4/4/9/535449-clarita-0-600-0-900-crop.jpg?v=a4bc9672df",
-      "link": "https://letterboxd.com/anokatx/film/clarita/",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Pwera Usog (2017)",
-      "category": "Movie",
-      "rating": 3.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/3/7/8/2/3/9/378239-pwera-usog-0-600-0-900-crop.jpg?v=f2e554af77",
-      "link": "https://letterboxd.com/anokatx/film/pwera-usog/",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping (2026)",
-      "category": "Movie",
-      "rating": 4.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/1/1/8/2/6/9/2/1182692-the-hunger-games-sunrise-on-the-reaping-0-600-0-900-crop.jpg?v=91001efc76",
-      "link": "https://letterboxd.com/anokatx/film/the-hunger-games-sunrise-on-the-reaping/",
-      "date": "2026-11-22T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "One Year to Live, Buy a Man (2026)",
-      "category": "Movie",
-      "rating": 4.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/1/5/1/8/4/5/1/1518451-one-year-to-live-buy-a-man-0-600-0-900-crop.jpg?v=a791e6705f",
-      "link": "https://letterboxd.com/anokatx/film/one-year-to-live-buy-a-man/",
-      "date": "2026-11-07T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Shin Godzilla (2016)",
-      "category": "Movie",
-      "rating": 5.0,
-      "cover": "https://a.ltrbxd.com/resized/sm/upload/8g/5p/p4/6b/8YWirGQidtZeSEmhqvQM5FrI6N1-0-600-0-900-crop.jpg?v=10e3695a0f",
-      "link": "https://letterboxd.com/anokatx/film/shin-godzilla/",
-      "date": "2026-10-15T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Forgotten Island (2026)",
-      "category": "Movie",
-      "rating": 4.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/1/3/4/1/7/3/7/1341737-forgotten-island-2026-0-600-0-900-crop.jpg?v=a0d4d1bb5e",
-      "link": "https://letterboxd.com/anokatx/film/forgotten-island-2026/",
-      "date": "2026-10-04T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Digger (2026)",
-      "category": "Movie",
-      "rating": 4.5,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/1/1/3/2/6/8/8/1132688-digger-2026-0-600-0-900-crop.jpg?v=81ec883a95",
-      "link": "https://letterboxd.com/anokatx/film/digger-2026/",
-      "date": "2026-10-04T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "The Silence of the Lambs (1991)",
-      "category": "Movie",
-      "rating": 4.5,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/5/1/7/8/2/51782-the-silence-of-the-lambs-0-600-0-900-crop.jpg?v=18d88bdff4",
-      "link": "https://letterboxd.com/anokatx/film/the-silence-of-the-lambs/",
-      "date": "2026-10-03T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "The Little Things (2021)",
-      "category": "Movie",
-      "rating": 3.5,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/5/2/9/5/2/9/529529-the-little-things-0-600-0-900-crop.jpg?v=bd98e22cc1",
-      "link": "https://letterboxd.com/anokatx/film/the-little-things-2021/",
-      "date": "2026-09-26T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Us (2019)",
-      "category": "Movie",
-      "rating": 4.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/3/9/0/5/2/0/390520-us-0-600-0-900-crop.jpg?v=968884c876",
-      "link": "https://letterboxd.com/anokatx/film/us-2019/",
-      "date": "2026-08-14T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Get Out (2017)",
-      "category": "Movie",
-      "rating": 4.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/3/5/3/1/1/7/353117-get-out-0-600-0-900-crop.jpg?v=136acec030",
-      "link": "https://letterboxd.com/anokatx/film/get-out-2017/",
-      "date": "2026-08-13T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "The Last House (2026)",
-      "category": "Movie",
-      "rating": 3.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/1/1/6/7/6/7/4/1167674-the-last-house-2026-0-600-0-900-crop.jpg?v=cb3208a300",
-      "link": "https://letterboxd.com/anokatx/film/the-last-house-2026/",
-      "date": "2026-08-10T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Spider-Man: Brand New Day (2026)",
-      "category": "Movie",
-      "rating": 4.5,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/8/7/2/8/7/1/872871-spider-man-brand-new-day-0-600-0-900-crop.jpg?v=ebe6beb4fc",
-      "link": "https://letterboxd.com/anokatx/film/spider-man-brand-new-day/",
-      "date": "2026-08-02T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "The Odyssey (2026)",
-      "category": "Movie",
-      "rating": 5.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/1/2/5/5/3/9/4/1255394-the-odyssey-2026-0-600-0-900-crop.jpg?v=1eed046d0c",
-      "link": "https://letterboxd.com/anokatx/film/the-odyssey-2026/",
-      "date": "2026-07-18T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "The Devil All the Time (2020)",
-      "category": "Movie",
-      "rating": 3.5,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/4/2/9/9/4/5/429945-the-devil-all-the-time-0-600-0-900-crop.jpg?v=4b048ec678",
-      "link": "https://letterboxd.com/anokatx/film/the-devil-all-the-time/",
-      "date": "2026-07-15T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Minions & Monsters (2026)",
-      "category": "Movie",
-      "rating": 4.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/1/1/9/6/8/0/8/1196808-minions-monsters-2026-0-600-0-900-crop.jpg?v=8ff282e996",
-      "link": "https://letterboxd.com/anokatx/film/minions-monsters-2026/",
-      "date": "2026-07-04T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Supergirl (2026)",
-      "category": "Movie",
-      "rating": 4.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/9/7/4/2/8/6/974286-supergirl-2026-0-600-0-900-crop.jpg?v=e85ddf39db",
-      "link": "https://letterboxd.com/anokatx/film/supergirl-2026/",
-      "date": "2026-06-27T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Pillion (2025)",
-      "category": "Movie",
-      "rating": 4.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/1/1/7/0/4/3/3/1170433-pillion-2025-0-600-0-900-crop.jpg?v=680a4585fe",
-      "link": "https://letterboxd.com/anokatx/film/pillion-2025/",
-      "date": "2026-06-20T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Maternal Instinct (2026)",
-      "category": "Movie",
-      "rating": 3.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/1/5/6/0/7/8/3/1560783-maternal-instinct-2026-0-600-0-900-crop.jpg?v=7978cfa68d",
-      "link": "https://letterboxd.com/anokatx/film/maternal-instinct-2026/",
-      "date": "2026-06-16T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Colony (2026)",
-      "category": "Movie",
-      "rating": 3.5,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/1/2/6/2/1/7/0/1262170-colony-2026-0-600-0-900-crop.jpg?v=cdc4b4bf4b",
-      "link": "https://letterboxd.com/anokatx/film/colony-2026/",
-      "date": "2026-05-31T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Salmokji: Whispering Water (2026)",
-      "category": "Movie",
-      "rating": 3.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/1/3/3/7/7/3/1/1337731-salmokji-whispering-water-0-600-0-900-crop.jpg?v=062e8c7ada",
-      "link": "https://letterboxd.com/anokatx/film/salmokji-whispering-water/",
-      "date": "2026-05-31T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Project Hail Mary (2026)",
-      "category": "Movie",
-      "rating": 5.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/6/1/1/2/8/8/611288-project-hail-mary-0-600-0-900-crop.jpg?v=ac31b6ec03",
-      "link": "https://letterboxd.com/anokatx/film/project-hail-mary/",
-      "date": "2026-05-26T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "The Sheep Detectives (2026)",
-      "category": "Movie",
-      "rating": 4.5,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/1/1/8/3/1/3/5/1183135-the-sheep-detectives-0-600-0-900-crop.jpg?v=c7b622176e",
-      "link": "https://letterboxd.com/anokatx/film/the-sheep-detectives/",
-      "date": "2026-05-16T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Twisters (2024)",
-      "category": "Movie",
-      "rating": 3.5,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/6/4/1/6/0/8/641608-twisters-0-600-0-900-crop.jpg?v=b1bb3d5cc7",
-      "link": "https://letterboxd.com/anokatx/film/twisters/",
-      "date": "2026-05-14T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Mudborn (2025)",
-      "category": "Movie",
-      "rating": 3.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/1/4/0/1/6/4/5/1401645-mudborn-0-600-0-900-crop.jpg?v=3ad42aa944",
-      "link": "https://letterboxd.com/anokatx/film/mudborn/",
-      "date": "2026-05-13T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Remarkably Bright Creatures (2026)",
-      "category": "Movie",
-      "rating": 3.5,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/1/2/1/5/3/7/0/1215370-remarkably-bright-creatures-0-600-0-900-crop.jpg?v=32466d1508",
-      "link": "https://letterboxd.com/anokatx/film/remarkably-bright-creatures/",
-      "date": "2026-05-10T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Wuthering Heights (2026)",
-      "category": "Movie",
-      "rating": 2.5,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/1/1/9/6/9/1/1/1196911-wuthering-heights-2026-0-600-0-900-crop.jpg?v=7d02cf3bdc",
-      "link": "https://letterboxd.com/anokatx/film/wuthering-heights-2026/",
-      "date": "2026-05-03T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "My Beautiful Man: Eternal (2023)",
-      "category": "Movie",
-      "rating": 3.5,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/9/6/0/2/2/7/960227-my-beautiful-man-eternal-0-600-0-900-crop.jpg?v=f0152b1c2b",
-      "link": "https://letterboxd.com/anokatx/film/my-beautiful-man-eternal/",
-      "date": "2026-04-24T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Mallari (2023)",
-      "category": "Movie",
-      "rating": 3.5,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/1/0/0/8/4/6/8/1008468-mallari-0-600-0-900-crop.jpg?v=776a9f989b",
-      "link": "https://letterboxd.com/anokatx/film/mallari/",
-      "date": "2026-04-22T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Abigail (2024)",
-      "category": "Movie",
-      "rating": 3.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/1/0/0/1/2/8/5/1001285-abigail-0-600-0-900-crop.jpg?v=39f001008d",
-      "link": "https://letterboxd.com/anokatx/film/abigail-2024/",
-      "date": "2026-04-21T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Conclave (2024)",
-      "category": "Movie",
-      "rating": 4.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/8/7/7/2/5/3/877253-conclave-0-600-0-900-crop.jpg?v=f9cbf50dec",
-      "link": "https://letterboxd.com/anokatx/film/conclave/",
-      "date": "2026-04-09T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Captain America: Brave New World (2025)",
-      "category": "Movie",
-      "rating": 3.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/7/3/8/2/9/2/738292-captain-america-brave-new-world-0-600-0-900-crop.jpg?v=97dff5b720",
-      "link": "https://letterboxd.com/anokatx/film/captain-america-brave-new-world/",
-      "date": "2026-01-28T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "KINKI (2025)",
-      "category": "Movie",
-      "rating": 4.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/1/2/8/4/2/9/1/1284291-kinki-2025-0-600-0-900-crop.jpg?v=8a064dc9e5",
-      "link": "https://letterboxd.com/anokatx/film/kinki-2025/",
-      "date": "2026-01-19T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Sore: A Wife from the Future (2025)",
-      "category": "Movie",
-      "rating": 4.5,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/1/2/7/0/8/1/4/1270814-sore-a-wife-from-the-future-0-600-0-900-crop.jpg?v=7a31b7c5a8",
-      "link": "https://letterboxd.com/anokatx/film/sore-a-wife-from-the-future/",
-      "date": "2026-01-10T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "The Perfect Neighbor (2025)",
-      "category": "Movie",
-      "rating": 4.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/1/2/8/4/1/5/7/1284157-the-perfect-neighbor-2025-0-600-0-900-crop.jpg?v=f3b31c60df",
-      "link": "https://letterboxd.com/anokatx/film/the-perfect-neighbour/",
-      "date": "2025-12-29T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "10DANCE (2025)",
-      "category": "Movie",
-      "rating": 4.5,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/1/2/8/3/3/1/0/1283310-10dance-0-600-0-900-crop.jpg?v=e56b17976a",
-      "link": "https://letterboxd.com/anokatx/film/10dance/",
-      "date": "2025-12-20T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "The Woman in the Yard (2025)",
-      "category": "Movie",
-      "rating": 3.5,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/1/1/2/7/8/1/3/1127813-the-woman-in-the-yard-0-600-0-900-crop.jpg?v=d636c6e891",
-      "link": "https://letterboxd.com/anokatx/film/the-woman-in-the-yard/",
-      "date": "2025-12-16T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Wake Up Dead Man (2025)",
-      "category": "Movie",
-      "rating": 4.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/7/2/9/1/1/3/729113-wake-up-dead-man-0-600-0-900-crop.jpg?v=85f3366617",
-      "link": "https://letterboxd.com/anokatx/film/wake-up-dead-man/",
-      "date": "2025-12-12T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Anora (2024)",
-      "category": "Movie",
-      "rating": 4.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/9/5/9/5/4/0/959540-anora-0-600-0-900-crop.jpg?v=6f92877033",
-      "link": "https://letterboxd.com/anokatx/film/anora/",
-      "date": "2025-12-11T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Bring Her Back (2025)",
-      "category": "Movie",
-      "rating": 3.5,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/1/0/3/7/6/2/7/1037627-bring-her-back-0-600-0-900-crop.jpg?v=defe1dae77",
-      "link": "https://letterboxd.com/anokatx/film/bring-her-back/",
-      "date": "2025-12-11T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "May December (2023)",
-      "category": "Movie",
-      "rating": 3.5,
-      "cover": "https://a.ltrbxd.com/resized/sm/upload/zh/p4/cg/6v/may-december-0-600-0-900-crop.jpg?v=40f7f230a3",
-      "link": "https://letterboxd.com/anokatx/film/may-december/",
-      "date": "2025-11-29T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Bugonia (2025)",
-      "category": "Movie",
-      "rating": 4.5,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/6/2/5/4/0/0/625400-bugonia-0-600-0-900-crop.jpg?v=4c6649150e",
-      "link": "https://letterboxd.com/anokatx/film/bugonia/",
-      "date": "2025-11-27T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "One Battle After Another (2025)",
-      "category": "Movie",
-      "rating": 4.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/9/5/1/2/7/7/951277-one-battle-after-another-0-600-0-900-crop.jpg?v=d27c4cc662",
-      "link": "https://letterboxd.com/anokatx/film/one-battle-after-another/",
-      "date": "2025-11-24T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Train Dreams (2025)",
-      "category": "Movie",
-      "rating": 4.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/1/1/2/5/3/8/3/1125383-train-dreams-0-600-0-900-crop.jpg?v=55740bb5b4",
-      "link": "https://letterboxd.com/anokatx/film/train-dreams/",
-      "date": "2025-11-24T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Wicked: For Good (2025)",
-      "category": "Movie",
-      "rating": 4.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/8/7/1/1/4/8/871148-wicked-for-good-0-600-0-900-crop.jpg?v=f1330d6f91",
-      "link": "https://letterboxd.com/anokatx/film/wicked-for-good/",
-      "date": "2025-11-23T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Juror #2 (2024)",
-      "category": "Movie",
-      "rating": 3.5,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/9/9/7/7/2/2/997722-juror-2-0-600-0-900-crop.jpg?v=14601fa694",
-      "link": "https://letterboxd.com/anokatx/film/juror-2/",
-      "date": "2025-11-20T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Trap (2024)",
-      "category": "Movie",
-      "rating": 3.5,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/9/3/1/1/6/4/931164-trap-0-600-0-900-crop.jpg?v=23298a998e",
-      "link": "https://letterboxd.com/anokatx/film/trap-2024/",
-      "date": "2025-11-20T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Death of a Unicorn (2025)",
-      "category": "Movie",
-      "rating": 3.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/1/0/3/9/7/3/6/1039736-death-of-a-unicorn-0-600-0-900-crop.jpg?v=973751852e",
-      "link": "https://letterboxd.com/anokatx/film/death-of-a-unicorn/",
-      "date": "2025-11-17T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "In Your Dreams (2025)",
-      "category": "Movie",
-      "rating": 3.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/1/0/0/7/5/9/0/1007590-in-your-dreams-2025-0-600-0-900-crop.jpg?v=555bcc797b",
-      "link": "https://letterboxd.com/anokatx/film/in-your-dreams-2025/",
-      "date": "2025-11-16T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Frankenstein (2025)",
-      "category": "Movie",
-      "rating": 4.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/9/5/8/1/0/0/958100-frankenstein-2025-0-600-0-900-crop.jpg?v=49a1ca2305",
-      "link": "https://letterboxd.com/anokatx/film/frankenstein-2025/",
-      "date": "2025-11-09T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
     {
       "title": "In Case They Don't Arrive (2016)",
       "category": "Movie",
@@ -1503,6 +1053,348 @@
       "cover": "https://image.tmdb.org/t/p/w500/sBpxTGLzKnvPSVtL5yQYpSxvKEb.jpg",
       "link": "https://boxd.it/bzJDOR",
       "date": "2025-11-02T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "Frankenstein (2025)",
+      "category": "Movie",
+      "rating": 4.0,
+      "cover": "https://image.tmdb.org/t/p/w500/g4JtvGlQO7DByTI6frUobqvSL3R.jpg",
+      "link": "https://boxd.it/bEyuM1",
+      "date": "2025-11-09T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "In Your Dreams (2025)",
+      "category": "Movie",
+      "rating": 3.0,
+      "cover": "https://image.tmdb.org/t/p/w500/ug0TqgmByPCEYzR9lQWQmyAa7sw.jpg",
+      "link": "https://boxd.it/bLU5sx",
+      "date": "2025-11-16T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "Death of a Unicorn (2025)",
+      "category": "Movie",
+      "rating": 3.0,
+      "cover": "https://image.tmdb.org/t/p/w500/xWlF2i51zUq7BUq4iJte1g9NyIM.jpg",
+      "link": "https://boxd.it/bLU7aZ",
+      "date": "2025-11-17T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "Trap (2024)",
+      "category": "Movie",
+      "rating": 3.5,
+      "cover": "https://image.tmdb.org/t/p/w500/jwoaKYVqPgYemFpaANL941EF94R.jpg",
+      "link": "https://boxd.it/bLZmkv",
+      "date": "2025-11-20T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "Juror #2 (2024)",
+      "category": "Movie",
+      "rating": 3.5,
+      "cover": "https://image.tmdb.org/t/p/w500/ugQkpGajKFQ8eyOEhGheR0HfWQ.jpg",
+      "link": "https://boxd.it/bMIUVb",
+      "date": "2025-11-20T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "Wicked: For Good (2025)",
+      "category": "Movie",
+      "rating": 4.0,
+      "cover": "https://image.tmdb.org/t/p/w500/si9tolnefLSUKaqQEGz1bWArOaL.jpg",
+      "link": "https://boxd.it/bOeJx1",
+      "date": "2025-11-23T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "Train Dreams (2025)",
+      "category": "Movie",
+      "rating": 4.0,
+      "cover": "https://image.tmdb.org/t/p/w500/jnaOmD9PmAkNjgVtCn17o7clOYe.jpg",
+      "link": "https://boxd.it/bP06Md",
+      "date": "2025-11-24T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "One Battle After Another (2025)",
+      "category": "Movie",
+      "rating": 4.0,
+      "cover": "https://image.tmdb.org/t/p/w500/lbBWwxBht4JFP5PsuJ5onpMqugW.jpg",
+      "link": "https://boxd.it/bPaSID",
+      "date": "2025-11-24T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "Bugonia (2025)",
+      "category": "Movie",
+      "rating": 4.5,
+      "cover": "https://image.tmdb.org/t/p/w500/rSdOua3wKMEaFWDcKAYWRjXQWOt.jpg",
+      "link": "https://boxd.it/bR40Wn",
+      "date": "2025-11-27T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "May December (2023)",
+      "category": "Movie",
+      "rating": 3.5,
+      "cover": "https://image.tmdb.org/t/p/w500/zhV7B610l7hjlri4ywikJ18ONuq.jpg",
+      "link": "https://boxd.it/bSejRv",
+      "date": "2025-11-29T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "Bring Her Back (2025)",
+      "category": "Movie",
+      "rating": 3.5,
+      "cover": "https://image.tmdb.org/t/p/w500/1Q3GlCXGYWELifxANYZ5OVMRVZl.jpg",
+      "link": "https://boxd.it/c0lwKj",
+      "date": "2025-12-11T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "Anora (2024)",
+      "category": "Movie",
+      "rating": 4.0,
+      "cover": "https://image.tmdb.org/t/p/w500/cgXk2tNYhJZLXdBDO5DidAVzQ82.jpg",
+      "link": "https://boxd.it/c0pRVv",
+      "date": "2025-12-11T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "Wake Up Dead Man (2025)",
+      "category": "Movie",
+      "rating": 4.0,
+      "cover": "https://image.tmdb.org/t/p/w500/qCOGGi8JBVEZMc3DVby8rUivyXz.jpg",
+      "link": "https://boxd.it/c1corJ",
+      "date": "2025-12-12T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "The Woman in the Yard (2025)",
+      "category": "Movie",
+      "rating": 3.5,
+      "cover": "https://image.tmdb.org/t/p/w500/n0WS2TsNcS6dtaZKzxipyO7LuCJ.jpg",
+      "link": "https://boxd.it/c4il71",
+      "date": "2025-12-16T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "10DANCE (2025)",
+      "category": "Movie",
+      "rating": 4.5,
+      "cover": "https://image.tmdb.org/t/p/w500/g4sR32zqIzvuHjaGtFRFZJfE5ni.jpg",
+      "link": "https://boxd.it/c8fGen",
+      "date": "2025-12-20T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "The Perfect Neighbor (2025)",
+      "category": "Movie",
+      "rating": 4.0,
+      "cover": "https://image.tmdb.org/t/p/w500/2NE7yN45zo19o4LJr6JFxDWmh2b.jpg",
+      "link": "https://boxd.it/ciAFKT",
+      "date": "2025-12-29T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "Sore: A Wife from the Future (2025)",
+      "category": "Movie",
+      "rating": 4.5,
+      "cover": "https://image.tmdb.org/t/p/w500/rpqkqiqv1nl9MbdnOLKLbqqkJSj.jpg",
+      "link": "https://boxd.it/cyCzsH",
+      "date": "2026-01-10T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "KINKI (2025)",
+      "category": "Movie",
+      "rating": 4.0,
+      "cover": "https://image.tmdb.org/t/p/w500/z8x77fhtP5kw1t7qsKmJ8WpHeKy.jpg",
+      "link": "https://boxd.it/cIEPaD",
+      "date": "2026-01-19T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "Captain America: Brave New World (2025)",
+      "category": "Movie",
+      "rating": 3.0,
+      "cover": "https://image.tmdb.org/t/p/w500/pzIddUEMWhWzfvLI3TwxUG2wGoi.jpg",
+      "link": "https://boxd.it/cS5VSh",
+      "date": "2026-01-28T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "Conclave (2024)",
+      "category": "Movie",
+      "rating": 4.0,
+      "cover": "https://image.tmdb.org/t/p/w500/m5x8D0bZ3eKqIVWZ5y7TnZ2oTVg.jpg",
+      "link": "https://boxd.it/e3SOaR",
+      "date": "2026-04-09T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "Abigail (2024)",
+      "category": "Movie",
+      "rating": 3.0,
+      "cover": "https://image.tmdb.org/t/p/w500/5gKKSoD3iezjoL7YqZONjmyAiRA.jpg",
+      "link": "https://boxd.it/e3TPbj",
+      "date": "2026-04-21T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "Mallari (2023)",
+      "category": "Movie",
+      "rating": 3.5,
+      "cover": "https://image.tmdb.org/t/p/w500/k11utHsPpfYdC5cr53TYe82ddV7.jpg",
+      "link": "https://boxd.it/e4FFGR",
+      "date": "2026-04-22T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "My Beautiful Man: Eternal (2023)",
+      "category": "Movie",
+      "rating": 3.5,
+      "cover": "https://image.tmdb.org/t/p/w500/ttGWPx69IfxkZUKAW2aqVBPG2Ad.jpg",
+      "link": "https://boxd.it/e68fM7",
+      "date": "2026-04-24T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "Wuthering Heights (2026)",
+      "category": "Movie",
+      "rating": 2.5,
+      "cover": "https://image.tmdb.org/t/p/w500/tHEUPDaoE9qZHNT6d6Bo4jKedbr.jpg",
+      "link": "https://boxd.it/edsub9",
+      "date": "2026-05-03T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "Remarkably Bright Creatures (2026)",
+      "category": "Movie",
+      "rating": 3.5,
+      "cover": "https://image.tmdb.org/t/p/w500/9HcEqn3D4J6b2Z0jK54id9nA0fr.jpg",
+      "link": "https://boxd.it/ejJcy3",
+      "date": "2026-05-10T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "Mudborn (2025)",
+      "category": "Movie",
+      "rating": 3.0,
+      "cover": "https://image.tmdb.org/t/p/w500/laxF5iCQbfSqjDIsoaBOJtz2C1N.jpg",
+      "link": "https://boxd.it/elnJOR",
+      "date": "2026-05-13T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "Twisters (2024)",
+      "category": "Movie",
+      "rating": 3.5,
+      "cover": "https://image.tmdb.org/t/p/w500/pjnD08FlMAIXsfOLKQbvmO0f0MD.jpg",
+      "link": "https://boxd.it/elXhMl",
+      "date": "2026-05-14T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "The Sheep Detectives (2026)",
+      "category": "Movie",
+      "rating": 4.5,
+      "cover": "https://image.tmdb.org/t/p/w500/iKy5460GdsoknM8ppmGlJbKxAKa.jpg",
+      "link": "https://boxd.it/enLmKj",
+      "date": "2026-05-16T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "Project Hail Mary (2026)",
+      "category": "Movie",
+      "rating": 5.0,
+      "cover": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
+      "link": "https://boxd.it/eAkmEN",
+      "date": "2026-05-26T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "Salmokji: Whispering Water (2026)",
+      "category": "Movie",
+      "rating": 3.0,
+      "cover": "https://image.tmdb.org/t/p/w500/bOl0rJ86WWxVYlQlGttHhHuYiPQ.jpg",
+      "link": "https://boxd.it/eAp6yJ",
+      "date": "2026-05-31T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "Colony (2026)",
+      "category": "Movie",
+      "rating": 3.5,
+      "cover": "https://image.tmdb.org/t/p/w500/enz3WLx5QU1FUyhXZld04QWIc6N.jpg",
+      "link": "https://boxd.it/eAp8TT",
+      "date": "2026-05-31T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "Maternal Instinct (2026)",
+      "category": "Movie",
+      "rating": 3.0,
+      "cover": "https://image.tmdb.org/t/p/w500/dOWWCLSwXS1MBtGEFeItbloiUEN.jpg",
+      "link": "https://boxd.it/eOzBP3",
+      "date": "2026-06-16T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "Pillion (2025)",
+      "category": "Movie",
+      "rating": 4.0,
+      "cover": "https://image.tmdb.org/t/p/w500/7Pd6ChSQjSXy4snJiorSdzg2cG3.jpg",
+      "link": "https://boxd.it/eRMIa5",
+      "date": "2026-06-20T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "Supergirl (2026)",
+      "category": "Movie",
+      "rating": 4.0,
+      "cover": "https://image.tmdb.org/t/p/w500/uhzRnTW4DM13UQBvZP3eVNzQTuz.jpg",
+      "link": "https://boxd.it/eXMWnL",
+      "date": "2026-06-27T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "Minions & Monsters (2026)",
+      "category": "Movie",
+      "rating": 4.0,
+      "cover": "https://image.tmdb.org/t/p/w500/4LwvU9SZc8QQzW1X1FAPhNbXnEU.jpg",
+      "link": "https://boxd.it/f5Gilb",
+      "date": "2026-07-04T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "The Devil All the Time (2020)",
+      "category": "Movie",
+      "rating": 3.5,
+      "cover": "https://image.tmdb.org/t/p/w500/bVL7LGq528h3KzeNI90HOVbV5uW.jpg",
+      "link": "https://boxd.it/ffnIPD",
+      "date": "2026-07-15T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "The Odyssey (2026)",
+      "category": "Movie",
+      "rating": 5.0,
+      "cover": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "link": "https://boxd.it/fiqDUL",
+      "date": "2026-07-18T00:00:00+00:00",
+      "source": "Letterboxd (export)"
+    },
+    {
+      "title": "Spider-Man: Brand New Day (2026)",
+      "category": "Movie",
+      "rating": 4.5,
+      "cover": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "link": "https://boxd.it/fB87Rl",
+      "date": "2026-08-02T00:00:00+00:00",
       "source": "Letterboxd (export)"
     },
     {
@@ -31674,6 +31566,15 @@
       "source": "AniList"
     },
     {
+      "title": "A Distorted Love for the Pathetic Omega",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx205342-0CGhQoEHIqaG.png",
+      "link": "https://anilist.co/manga/205342",
+      "date": "2026-12-16T14:54:02+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "Sono Otoko, Goyoujin",
       "category": "Manga",
       "rating": 3.5,
@@ -31707,6 +31608,33 @@
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/12575.jpg",
       "link": "https://anilist.co/manga/42575",
       "date": "2026-12-12T20:27:07+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "I Accidentally Slept With the Guy I Stan",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx173480-s6rqww4EQvew.jpg",
+      "link": "https://anilist.co/manga/173480",
+      "date": "2026-12-16T15:25:27+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "Our Gamble in Bed",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx143626-bqSybvDzIvn6.jpg",
+      "link": "https://anilist.co/manga/143626",
+      "date": "2026-12-16T16:36:20+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "Our Gamble in Bed -Drunk and Soaked-",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx199489-8XqKGXxBjkim.jpg",
+      "link": "https://anilist.co/manga/199489",
+      "date": "2026-12-16T16:36:37+00:00",
       "source": "AniList"
     },
     {
@@ -43893,15 +43821,6 @@
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx109130-oKKQcDTUmRdI.jpg",
       "link": "https://anilist.co/manga/109130",
       "date": "2026-12-09T11:19:39+00:00",
-      "source": "AniList"
-    },
-    {
-      "title": "A Distorted Love for the Pathetic Omega",
-      "category": "Manga",
-      "rating": null,
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx205342-0CGhQoEHIqaG.png",
-      "link": "https://anilist.co/manga/205342",
-      "date": "2026-12-11T07:49:34+00:00",
       "source": "AniList"
     },
     {
@@ -61530,7 +61449,7 @@
       "title": "The WONDERfools",
       "category": "Asian Drama",
       "rating": null,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/l0m8bJ_4c.jpg?v=1",
       "link": "https://mydramalist.com/768853-the-b-team",
       "date": null,
       "source": "MyDramaList"
