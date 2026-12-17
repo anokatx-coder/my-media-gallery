@@ -1,7 +1,16 @@
 {
-  "updated_at": "2026-12-17T04:24:23.598378+00:00",
-  "count": 7096,
+  "updated_at": "2026-12-17T14:56:30.094665+00:00",
+  "count": 7098,
   "items": [
+    {
+      "title": "Avengers: Doomsday (2026)",
+      "category": "Movie",
+      "rating": 4.0,
+      "cover": "https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411",
+      "link": "https://letterboxd.com/anokatx/film/avengers-doomsday/",
+      "date": "2026-12-17T00:00:00+00:00",
+      "source": "Letterboxd"
+    },
     {
       "title": "Seklusyon (2016)",
       "category": "Movie",
@@ -81,15 +90,6 @@
       "cover": "https://a.ltrbxd.com/resized/film-poster/5/1/7/8/2/51782-the-silence-of-the-lambs-0-600-0-900-crop.jpg?v=18d88bdff4",
       "link": "https://letterboxd.com/anokatx/film/the-silence-of-the-lambs/",
       "date": "2026-10-03T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "The Little Things (2021)",
-      "category": "Movie",
-      "rating": 3.5,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/5/2/9/5/2/9/529529-the-little-things-0-600-0-900-crop.jpg?v=bd98e22cc1",
-      "link": "https://letterboxd.com/anokatx/film/the-little-things-2021/",
-      "date": "2026-09-26T00:00:00+00:00",
       "source": "Letterboxd"
     },
     {
@@ -31728,6 +31728,15 @@
       "source": "AniList"
     },
     {
+      "title": "I don't care if it's a performance, just devour me!",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx157424-07jEUb5Nm9sI.jpg",
+      "link": "https://anilist.co/manga/157424",
+      "date": "2026-12-17T14:30:04+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "A Man and His Cat",
       "category": "Manga",
       "rating": null,
@@ -43911,6 +43920,15 @@
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx109130-oKKQcDTUmRdI.jpg",
       "link": "https://anilist.co/manga/109130",
       "date": "2026-12-09T11:19:39+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "Fair Bianca",
+      "category": "Manga",
+      "rating": null,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx88650-MkNyGEhfiylH.jpg",
+      "link": "https://anilist.co/manga/88650",
+      "date": "2026-12-17T12:46:25+00:00",
       "source": "AniList"
     },
     {
@@ -61602,7 +61620,7 @@
       "title": "Agency",
       "category": "Asian Drama",
       "rating": 4.2,
-      "cover": "https://i.mydramalist.com/pEK1y_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/723665-advertising-agency",
       "date": null,
       "source": "MyDramaList"
@@ -62106,7 +62124,7 @@
       "title": "I Cannot Reach You",
       "category": "Asian Drama",
       "rating": 4.2,
-      "cover": "https://i.mydramalist.com/jQWW5r_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/751409-kimi-ni-wa-todokanai",
       "date": null,
       "source": "MyDramaList"
@@ -62223,7 +62241,7 @@
       "title": "Love Begins in the World of If",
       "category": "Asian Drama",
       "rating": 4.0,
-      "cover": "https://i.mydramalist.com/yWljYK_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/801576-if-no-sekai-de-koi-ga-hajimaru",
       "date": null,
       "source": "MyDramaList"
@@ -62313,7 +62331,7 @@
       "title": "Melo Movie",
       "category": "Asian Drama",
       "rating": 4.0,
-      "cover": "https://i.mydramalist.com/YYlemA_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/758615-melo-movie",
       "date": null,
       "source": "MyDramaList"
@@ -62340,7 +62358,7 @@
       "title": "Mood of the Day",
       "category": "Asian Drama",
       "rating": 4.0,
-      "cover": "https://i.mydramalist.com/041Jkc.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/11235-mood-of-the-day",
       "date": null,
       "source": "MyDramaList"
@@ -62979,7 +62997,7 @@
       "title": "The Negotiation",
       "category": "Asian Drama",
       "rating": 4.8,
-      "cover": "https://i.mydramalist.com/rYpbmc.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/23890-negotiation",
       "date": null,
       "source": "MyDramaList"
@@ -63249,7 +63267,7 @@
       "title": "Cheat On Me, if You Can",
       "category": "Asian Drama",
       "rating": null,
-      "cover": "https://i.mydramalist.com/BNk5b_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/58595-when-the-wind-blows-and-dies",
       "date": null,
       "source": "MyDramaList"
@@ -63294,7 +63312,7 @@
       "title": "Flex X Cop",
       "category": "Asian Drama",
       "rating": null,
-      "cover": "https://i.mydramalist.com/qYbz7B_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/746193-gold-spoon",
       "date": null,
       "source": "MyDramaList"
@@ -63843,7 +63861,7 @@
       "title": "The King: Eternal Monarch",
       "category": "Asian Drama",
       "rating": null,
-      "cover": "https://i.mydramalist.com/eoD8Wc.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/35039-the-king-the-eternal-monarch",
       "date": null,
       "source": "MyDramaList"
@@ -63852,7 +63870,7 @@
       "title": "Tomorrow",
       "category": "Asian Drama",
       "rating": null,
-      "cover": "https://i.mydramalist.com/qjBQ2_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/695963-tomorrow",
       "date": null,
       "source": "MyDramaList"
