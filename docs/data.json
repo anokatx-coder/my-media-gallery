@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T14:56:30.094665+00:00",
-  "count": 7098,
+  "updated_at": "2026-12-17T20:18:16.906459+00:00",
+  "count": 7099,
   "items": [
     {
       "title": "Avengers: Doomsday (2026)",
@@ -31737,6 +31737,15 @@
       "source": "AniList"
     },
     {
+      "title": "Boys, Love and Plants",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx170038-304HNKzuNY4l.jpg",
+      "link": "https://anilist.co/manga/170038",
+      "date": "2026-12-17T15:09:52+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "A Man and His Cat",
       "category": "Manga",
       "rating": null,
@@ -61620,7 +61629,7 @@
       "title": "Agency",
       "category": "Asian Drama",
       "rating": 4.2,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/pEK1y_4c.jpg?v=1",
       "link": "https://mydramalist.com/723665-advertising-agency",
       "date": null,
       "source": "MyDramaList"
@@ -62124,7 +62133,7 @@
       "title": "I Cannot Reach You",
       "category": "Asian Drama",
       "rating": 4.2,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/jQWW5r_4c.jpg?v=1",
       "link": "https://mydramalist.com/751409-kimi-ni-wa-todokanai",
       "date": null,
       "source": "MyDramaList"
@@ -62133,7 +62142,7 @@
       "title": "I Hear the Sunspot",
       "category": "Asian Drama",
       "rating": 4.5,
-      "cover": "https://i.mydramalist.com/d0Jp5g_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/770941-hidamari-ga-kikoeru",
       "date": null,
       "source": "MyDramaList"
@@ -62241,7 +62250,7 @@
       "title": "Love Begins in the World of If",
       "category": "Asian Drama",
       "rating": 4.0,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/yWljYK_4c.jpg?v=1",
       "link": "https://mydramalist.com/801576-if-no-sekai-de-koi-ga-hajimaru",
       "date": null,
       "source": "MyDramaList"
@@ -62331,7 +62340,7 @@
       "title": "Melo Movie",
       "category": "Asian Drama",
       "rating": 4.0,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/YYlemA_4c.jpg?v=1",
       "link": "https://mydramalist.com/758615-melo-movie",
       "date": null,
       "source": "MyDramaList"
@@ -62358,7 +62367,7 @@
       "title": "Mood of the Day",
       "category": "Asian Drama",
       "rating": 4.0,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/041Jkc.jpg?v=1",
       "link": "https://mydramalist.com/11235-mood-of-the-day",
       "date": null,
       "source": "MyDramaList"
@@ -62997,7 +63006,7 @@
       "title": "The Negotiation",
       "category": "Asian Drama",
       "rating": 4.8,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/rYpbmc.jpg?v=1",
       "link": "https://mydramalist.com/23890-negotiation",
       "date": null,
       "source": "MyDramaList"
@@ -63267,7 +63276,7 @@
       "title": "Cheat On Me, if You Can",
       "category": "Asian Drama",
       "rating": null,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/BNk5b_4c.jpg?v=1",
       "link": "https://mydramalist.com/58595-when-the-wind-blows-and-dies",
       "date": null,
       "source": "MyDramaList"
@@ -63312,7 +63321,7 @@
       "title": "Flex X Cop",
       "category": "Asian Drama",
       "rating": null,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/qYbz7B_4c.jpg?v=1",
       "link": "https://mydramalist.com/746193-gold-spoon",
       "date": null,
       "source": "MyDramaList"
@@ -63861,7 +63870,7 @@
       "title": "The King: Eternal Monarch",
       "category": "Asian Drama",
       "rating": null,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/eoD8Wc.jpg?v=1",
       "link": "https://mydramalist.com/35039-the-king-the-eternal-monarch",
       "date": null,
       "source": "MyDramaList"
@@ -63870,7 +63879,7 @@
       "title": "Tomorrow",
       "category": "Asian Drama",
       "rating": null,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/qjBQ2_4c.jpg?v=1",
       "link": "https://mydramalist.com/695963-tomorrow",
       "date": null,
       "source": "MyDramaList"
