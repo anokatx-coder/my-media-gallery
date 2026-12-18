@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T10:19:40.993960+00:00",
+  "updated_at": "2026-12-18T17:21:07.834697+00:00",
   "count": 7100,
   "items": [
     {
@@ -19322,7 +19322,7 @@
       "rating": 4.5,
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx169386-J06vfCAwPIY1.jpg",
       "link": "https://anilist.co/manga/169386",
-      "date": "2024-06-29T10:35:00+00:00",
+      "date": "2026-12-18T10:17:33+00:00",
       "source": "AniList"
     },
     {
@@ -29457,6 +29457,15 @@
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx143820-FtOAJX91142V.png",
       "link": "https://anilist.co/manga/143820",
       "date": "2026-02-06T16:23:51+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "LOVE IS PAIN",
+      "category": "Manga",
+      "rating": 4.0,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx198527-QuOnfoQyBPww.jpg",
+      "link": "https://anilist.co/manga/198527",
+      "date": "2026-12-18T14:42:21+00:00",
       "source": "AniList"
     },
     {
@@ -43149,15 +43158,6 @@
       "source": "AniList"
     },
     {
-      "title": "LOVE IS PAIN",
-      "category": "Manga",
-      "rating": null,
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx198527-QuOnfoQyBPww.jpg",
-      "link": "https://anilist.co/manga/198527",
-      "date": "2026-02-06T16:38:10+00:00",
-      "source": "AniList"
-    },
-    {
       "title": "A Howl of the Heart",
       "category": "Manga",
       "rating": null,
@@ -43578,15 +43578,6 @@
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx198063-m7m0v1xqJiql.jpg",
       "link": "https://anilist.co/manga/198063",
       "date": "2026-07-22T12:19:49+00:00",
-      "source": "AniList"
-    },
-    {
-      "title": "Venus in December",
-      "category": "Manga",
-      "rating": null,
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx176748-TFQfDBxGCrG2.jpg",
-      "link": "https://anilist.co/manga/176748",
-      "date": "2026-07-25T12:34:23+00:00",
       "source": "AniList"
     },
     {
@@ -58607,7 +58598,7 @@
       "rating": null,
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx162975-64iLk3jHPPJj.jpg",
       "link": "https://anilist.co/manga/162975",
-      "date": "2026-03-27T13:02:29+00:00",
+      "date": "2026-12-18T12:11:23+00:00",
       "source": "AniList"
     },
     {
@@ -58806,6 +58797,15 @@
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx196582-yTqD371pH8n1.jpg",
       "link": "https://anilist.co/manga/196582",
       "date": "2026-10-16T22:53:55+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "Venus in December",
+      "category": "Manga",
+      "rating": null,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx176748-TFQfDBxGCrG2.jpg",
+      "link": "https://anilist.co/manga/176748",
+      "date": "2026-12-18T14:04:17+00:00",
       "source": "AniList"
     },
     {
@@ -62628,7 +62628,7 @@
       "title": "Peninsula",
       "category": "Asian Drama",
       "rating": 3.8,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/YYrzBo_4c.jpg?v=1",
       "link": "https://mydramalist.com/32646-peninsula",
       "date": null,
       "source": "MyDramaList"
