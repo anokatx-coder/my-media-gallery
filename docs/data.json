@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T20:18:16.906459+00:00",
+  "updated_at": "2026-12-18T03:43:56.241952+00:00",
   "count": 7099,
   "items": [
     {
@@ -17922,7 +17922,7 @@
       "source": "AniList"
     },
     {
-      "title": "Hatsukoi ni wa Kanawanai!",
+      "title": "There's No Beating First Love",
       "category": "Manga",
       "rating": 4.0,
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx150572-pdOMj92czeEI.jpg",
@@ -41970,15 +41970,6 @@
       "source": "AniList"
     },
     {
-      "title": "Yes, No, or Maybe?",
-      "category": "Manga",
-      "rating": null,
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx183639-NurKsxMohfof.jpg",
-      "link": "https://anilist.co/manga/183639",
-      "date": "2026-03-13T08:35:04+00:00",
-      "source": "AniList"
-    },
-    {
       "title": "Otogibanashi wa Awa to Kie",
       "category": "Manga",
       "rating": null,
@@ -57549,6 +57540,15 @@
       "source": "AniList"
     },
     {
+      "title": "Yes, No, or Maybe?",
+      "category": "Manga",
+      "rating": null,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx183639-NurKsxMohfof.jpg",
+      "link": "https://anilist.co/manga/183639",
+      "date": "2026-12-18T03:03:56+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "Fated NOT to Meet",
       "category": "Manga",
       "rating": null,
@@ -62142,7 +62142,7 @@
       "title": "I Hear the Sunspot",
       "category": "Asian Drama",
       "rating": 4.5,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/d0Jp5g_4c.jpg?v=1",
       "link": "https://mydramalist.com/770941-hidamari-ga-kikoeru",
       "date": null,
       "source": "MyDramaList"
@@ -62340,7 +62340,7 @@
       "title": "Melo Movie",
       "category": "Asian Drama",
       "rating": 4.0,
-      "cover": "https://i.mydramalist.com/YYlemA_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/758615-melo-movie",
       "date": null,
       "source": "MyDramaList"
@@ -62943,7 +62943,7 @@
       "title": "The Full-Time Wife Escapist",
       "category": "Asian Drama",
       "rating": 4.5,
-      "cover": "https://i.mydramalist.com/WR0QW_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/19702-nigeru-wa-haji-da-ga-yaku-ni-tatsu",
       "date": null,
       "source": "MyDramaList"
@@ -63267,7 +63267,7 @@
       "title": "Call It Love",
       "category": "Asian Drama",
       "rating": null,
-      "cover": "https://i.mydramalist.com/1wm5R5_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/726339-tell-me-it-s-love",
       "date": null,
       "source": "MyDramaList"
