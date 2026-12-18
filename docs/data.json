@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T03:43:56.241952+00:00",
-  "count": 7099,
+  "updated_at": "2026-12-18T10:19:40.993960+00:00",
+  "count": 7100,
   "items": [
     {
       "title": "Avengers: Doomsday (2026)",
@@ -43815,15 +43815,6 @@
       "source": "AniList"
     },
     {
-      "title": "Caught in Your Web",
-      "category": "Manga",
-      "rating": null,
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx197258-uDZER47cGH5x.jpg",
-      "link": "https://anilist.co/manga/197258",
-      "date": "2026-11-12T10:32:58+00:00",
-      "source": "AniList"
-    },
-    {
       "title": "A Nightingale Awaits the Blooming Love of Spring",
       "category": "Manga",
       "rating": null,
@@ -43929,6 +43920,15 @@
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx88650-MkNyGEhfiylH.jpg",
       "link": "https://anilist.co/manga/88650",
       "date": "2026-12-17T12:46:25+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "Cycle",
+      "category": "Manga",
+      "rating": null,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx216349-LKsS3VTojQ3R.jpg",
+      "link": "https://anilist.co/manga/216349",
+      "date": "2026-12-18T10:14:05+00:00",
       "source": "AniList"
     },
     {
@@ -59007,6 +59007,15 @@
       "source": "AniList"
     },
     {
+      "title": "Caught in Your Web",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx197258-uDZER47cGH5x.jpg",
+      "link": "https://anilist.co/manga/197258",
+      "date": "2026-12-18T04:48:49+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "The Happiest In The World!",
       "category": "Manga",
       "rating": null,
@@ -62340,7 +62349,7 @@
       "title": "Melo Movie",
       "category": "Asian Drama",
       "rating": 4.0,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/YYlemA_4c.jpg?v=1",
       "link": "https://mydramalist.com/758615-melo-movie",
       "date": null,
       "source": "MyDramaList"
@@ -62619,7 +62628,7 @@
       "title": "Peninsula",
       "category": "Asian Drama",
       "rating": 3.8,
-      "cover": "https://i.mydramalist.com/YYrzBo_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/32646-peninsula",
       "date": null,
       "source": "MyDramaList"
@@ -62943,7 +62952,7 @@
       "title": "The Full-Time Wife Escapist",
       "category": "Asian Drama",
       "rating": 4.5,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/WR0QW_4c.jpg?v=1",
       "link": "https://mydramalist.com/19702-nigeru-wa-haji-da-ga-yaku-ni-tatsu",
       "date": null,
       "source": "MyDramaList"
@@ -63267,7 +63276,7 @@
       "title": "Call It Love",
       "category": "Asian Drama",
       "rating": null,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/1wm5R5_4c.jpg?v=1",
       "link": "https://mydramalist.com/726339-tell-me-it-s-love",
       "date": null,
       "source": "MyDramaList"
