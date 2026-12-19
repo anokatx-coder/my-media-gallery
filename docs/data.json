@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T23:22:01.602554+00:00",
+  "updated_at": "2026-12-19T03:39:39.595795+00:00",
   "count": 7100,
   "items": [
     {
@@ -30648,7 +30648,7 @@
       "source": "AniList"
     },
     {
-      "title": "Koigokoro Kaihatsu Jikkyou",
+      "title": "Love Development Live",
       "category": "Manga",
       "rating": 4.0,
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx188563-3NhAheFTisrE.jpg",
@@ -31752,6 +31752,15 @@
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx170038-304HNKzuNY4l.jpg",
       "link": "https://anilist.co/manga/170038",
       "date": "2026-12-17T15:09:52+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "Cycle",
+      "category": "Manga",
+      "rating": 4.0,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx216349-LKsS3VTojQ3R.jpg",
+      "link": "https://anilist.co/manga/216349",
+      "date": "2026-12-19T01:24:29+00:00",
       "source": "AniList"
     },
     {
@@ -43911,15 +43920,6 @@
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx88650-MkNyGEhfiylH.jpg",
       "link": "https://anilist.co/manga/88650",
       "date": "2026-12-17T12:46:25+00:00",
-      "source": "AniList"
-    },
-    {
-      "title": "Cycle",
-      "category": "Manga",
-      "rating": null,
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx216349-LKsS3VTojQ3R.jpg",
-      "link": "https://anilist.co/manga/216349",
-      "date": "2026-12-18T10:14:05+00:00",
       "source": "AniList"
     },
     {
@@ -58391,7 +58391,7 @@
       "rating": null,
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx204291-oWbDQY2ptUl3.jpg",
       "link": "https://anilist.co/manga/204291",
-      "date": "2026-11-05T11:56:51+00:00",
+      "date": "2026-12-19T01:39:35+00:00",
       "source": "AniList"
     },
     {
@@ -62016,7 +62016,7 @@
       "title": "Extraordinary Attorney Woo",
       "category": "Asian Drama",
       "rating": 5.0,
-      "cover": "https://i.mydramalist.com/dgJJz_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/705723-strange-lawyer-woo-young-woo",
       "date": null,
       "source": "MyDramaList"
