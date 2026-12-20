@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T22:47:34.209303+00:00",
-  "count": 7104,
+  "updated_at": "2026-12-20T03:21:09.525479+00:00",
+  "count": 7105,
   "items": [
     {
       "title": "Avengers: Doomsday (2026)",
@@ -31800,6 +31800,15 @@
       "source": "AniList"
     },
     {
+      "title": "I like your smell",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx96194-qa3LnqWn9Xr0.png",
+      "link": "https://anilist.co/manga/96194",
+      "date": "2026-12-19T23:15:47+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "A Man and His Cat",
       "category": "Manga",
       "rating": null,
@@ -61980,7 +61989,7 @@
       "title": "Depth of Field",
       "category": "Asian Drama",
       "rating": 4.0,
-      "cover": "https://i.mydramalist.com/nO78yL_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/793074-hishakai-shindo",
       "date": null,
       "source": "MyDramaList"
@@ -63438,7 +63447,7 @@
       "title": "Knight Flower",
       "category": "Asian Drama",
       "rating": null,
-      "cover": "https://i.mydramalist.com/60pKAO_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/743683-flowers-that-bloom-at-night",
       "date": null,
       "source": "MyDramaList"
