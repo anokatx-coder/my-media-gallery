@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T05:17:02.847051+00:00",
-  "count": 7107,
+  "updated_at": "2026-12-22T15:34:26.828451+00:00",
+  "count": 7109,
   "items": [
     {
       "title": "Shake, Rattle & Roll Extreme (2023)",
@@ -31854,6 +31854,15 @@
       "source": "AniList"
     },
     {
+      "title": "House Backer",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx138915-fXCdb1NFwOa9.jpg",
+      "link": "https://anilist.co/manga/138915",
+      "date": "2026-12-22T15:07:48+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "A Man and His Cat",
       "category": "Manga",
       "rating": null,
@@ -44010,6 +44019,15 @@
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx88650-MkNyGEhfiylH.jpg",
       "link": "https://anilist.co/manga/88650",
       "date": "2026-12-17T12:46:25+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "Hoenai Inu wa, Neko wo Naderu",
+      "category": "Manga",
+      "rating": null,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx174692-S7QFdD2Z01Fa.jpg",
+      "link": "https://anilist.co/manga/174692",
+      "date": "2026-12-22T07:28:09+00:00",
       "source": "AniList"
     },
     {
@@ -62466,7 +62484,7 @@
       "title": "My Beautiful Man Season 2",
       "category": "Asian Drama",
       "rating": 4.5,
-      "cover": "https://i.mydramalist.com/x46vV0_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/746911-utsukushii-kare-season-2",
       "date": null,
       "source": "MyDramaList"
