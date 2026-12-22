@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T15:34:26.828451+00:00",
-  "count": 7109,
+  "updated_at": "2026-12-22T21:17:32.332057+00:00",
+  "count": 7110,
   "items": [
     {
       "title": "Shake, Rattle & Roll Extreme (2023)",
@@ -31863,6 +31863,15 @@
       "source": "AniList"
     },
     {
+      "title": "No Color",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx43382-TTJs8HvvFg2y.png",
+      "link": "https://anilist.co/manga/43382",
+      "date": "2026-12-22T15:48:08+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "A Man and His Cat",
       "category": "Manga",
       "rating": null,
@@ -61935,7 +61944,7 @@
       "title": "Clean with Passion for Now",
       "category": "Asian Drama",
       "rating": 4.0,
-      "cover": "https://i.mydramalist.com/g0NLYq_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/26049-clean-with-passion-for-now",
       "date": null,
       "source": "MyDramaList"
@@ -62484,7 +62493,7 @@
       "title": "My Beautiful Man Season 2",
       "category": "Asian Drama",
       "rating": 4.5,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/x46vV0_4c.jpg?v=1",
       "link": "https://mydramalist.com/746911-utsukushii-kare-season-2",
       "date": null,
       "source": "MyDramaList"
@@ -63897,7 +63906,7 @@
       "title": "Monthly Magazine Home",
       "category": "Asian Drama",
       "rating": null,
-      "cover": "https://i.mydramalist.com/QkVy4_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/59909-monthly-house",
       "date": null,
       "source": "MyDramaList"
