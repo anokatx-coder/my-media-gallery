@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-23T04:33:05.129620+00:00",
-  "count": 7110,
+  "updated_at": "2026-12-23T15:30:55.329526+00:00",
+  "count": 7111,
   "items": [
+    {
+      "title": "Shake, Rattle & Roll XV (2014)",
+      "category": "Movie",
+      "rating": 3.0,
+      "cover": "https://a.ltrbxd.com/resized/film-poster/2/7/3/5/7/4/273574-shake-rattle-roll-xv-0-600-0-900-crop.jpg?v=cdc22b1f56",
+      "link": "https://letterboxd.com/anokatx/film/shake-rattle-roll-xv/",
+      "date": "2026-12-23T00:00:00+00:00",
+      "source": "Letterboxd"
+    },
+    {
+      "title": "Shake, Rattle, and Roll Fourteen: The Invasion (2012)",
+      "category": "Movie",
+      "rating": 2.5,
+      "cover": "https://a.ltrbxd.com/resized/film-poster/1/2/8/0/4/4/128044-shake-rattle-and-roll-fourteen-the-invasion-0-600-0-900-crop.jpg?v=f2ddeb3d30",
+      "link": "https://letterboxd.com/anokatx/film/shake-rattle-and-roll-fourteen-the-invasion/",
+      "date": "2026-12-22T00:00:00+00:00",
+      "source": "Letterboxd"
+    },
     {
       "title": "Shake, Rattle & Roll 13 (2011)",
       "category": "Movie",
@@ -72,24 +90,6 @@
       "cover": "https://a.ltrbxd.com/resized/film-poster/1/1/8/2/6/9/2/1182692-the-hunger-games-sunrise-on-the-reaping-0-600-0-900-crop.jpg?v=91001efc76",
       "link": "https://letterboxd.com/anokatx/film/the-hunger-games-sunrise-on-the-reaping/",
       "date": "2026-11-22T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "One Year to Live, Buy a Man (2026)",
-      "category": "Movie",
-      "rating": 4.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/1/5/1/8/4/5/1/1518451-one-year-to-live-buy-a-man-0-600-0-900-crop.jpg?v=a791e6705f",
-      "link": "https://letterboxd.com/anokatx/film/one-year-to-live-buy-a-man/",
-      "date": "2026-11-07T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Shin Godzilla (2016)",
-      "category": "Movie",
-      "rating": 5.0,
-      "cover": "https://a.ltrbxd.com/resized/sm/upload/8g/5p/p4/6b/8YWirGQidtZeSEmhqvQM5FrI6N1-0-600-0-900-crop.jpg?v=10e3695a0f",
-      "link": "https://letterboxd.com/anokatx/film/shin-godzilla/",
-      "date": "2026-10-15T00:00:00+00:00",
       "source": "Letterboxd"
     },
     {
@@ -31872,6 +31872,15 @@
       "source": "AniList"
     },
     {
+      "title": "Taeyangeul Pihaneun Beop",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx156824-KdfgE6e7AL94.jpg",
+      "link": "https://anilist.co/manga/156824",
+      "date": "2026-12-23T13:41:18+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "A Man and His Cat",
       "category": "Manga",
       "rating": null,
@@ -43902,15 +43911,6 @@
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx189643-eZDjeRrVqf9b.jpg",
       "link": "https://anilist.co/manga/189643",
       "date": "2026-11-09T06:53:10+00:00",
-      "source": "AniList"
-    },
-    {
-      "title": "Haruki-kun-chi no Koi Jihen",
-      "category": "Manga",
-      "rating": null,
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx197113-rXtQLXGbUszi.jpg",
-      "link": "https://anilist.co/manga/197113",
-      "date": "2026-11-10T11:23:48+00:00",
       "source": "AniList"
     },
     {
@@ -59097,6 +59097,15 @@
       "source": "AniList"
     },
     {
+      "title": "Haruki-kun-chi no Koi Jihen",
+      "category": "Manga",
+      "rating": null,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx197113-rXtQLXGbUszi.jpg",
+      "link": "https://anilist.co/manga/197113",
+      "date": "2026-12-23T14:26:10+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "Caught in Your Web",
       "category": "Manga",
       "rating": 3.5,
@@ -63699,7 +63708,7 @@
       "title": "One Day Off",
       "category": "Asian Drama",
       "rating": null,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/pdBK8n_4c.jpg?v=1",
       "link": "https://mydramalist.com/738123-park-ha-kyung-travel-diary",
       "date": null,
       "source": "MyDramaList"
