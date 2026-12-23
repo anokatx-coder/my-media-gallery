@@ -1,7 +1,16 @@
 {
-  "updated_at": "2026-12-22T21:17:32.332057+00:00",
+  "updated_at": "2026-12-23T04:33:05.129620+00:00",
   "count": 7110,
   "items": [
+    {
+      "title": "Shake, Rattle & Roll 13 (2011)",
+      "category": "Movie",
+      "rating": 3.5,
+      "cover": "https://a.ltrbxd.com/resized/film-poster/8/2/0/0/6/82006-shake-rattle-roll-13-0-600-0-900-crop.jpg?v=0a90c2ad99",
+      "link": "https://letterboxd.com/anokatx/film/shake-rattle-roll-13/",
+      "date": "2026-12-22T00:00:00+00:00",
+      "source": "Letterboxd"
+    },
     {
       "title": "Shake, Rattle & Roll Extreme (2023)",
       "category": "Movie",
@@ -81,15 +90,6 @@
       "cover": "https://a.ltrbxd.com/resized/sm/upload/8g/5p/p4/6b/8YWirGQidtZeSEmhqvQM5FrI6N1-0-600-0-900-crop.jpg?v=10e3695a0f",
       "link": "https://letterboxd.com/anokatx/film/shin-godzilla/",
       "date": "2026-10-15T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Forgotten Island (2026)",
-      "category": "Movie",
-      "rating": 4.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/1/3/4/1/7/3/7/1341737-forgotten-island-2026-0-600-0-900-crop.jpg?v=a0d4d1bb5e",
-      "link": "https://letterboxd.com/anokatx/film/forgotten-island-2026/",
-      "date": "2026-10-04T00:00:00+00:00",
       "source": "Letterboxd"
     },
     {
@@ -61944,7 +61944,7 @@
       "title": "Clean with Passion for Now",
       "category": "Asian Drama",
       "rating": 4.0,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/g0NLYq_4c.jpg?v=1",
       "link": "https://mydramalist.com/26049-clean-with-passion-for-now",
       "date": null,
       "source": "MyDramaList"
@@ -63699,7 +63699,7 @@
       "title": "One Day Off",
       "category": "Asian Drama",
       "rating": null,
-      "cover": "https://i.mydramalist.com/pdBK8n_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/738123-park-ha-kyung-travel-diary",
       "date": null,
       "source": "MyDramaList"
@@ -63906,7 +63906,7 @@
       "title": "Monthly Magazine Home",
       "category": "Asian Drama",
       "rating": null,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/QkVy4_4c.jpg?v=1",
       "link": "https://mydramalist.com/59909-monthly-house",
       "date": null,
       "source": "MyDramaList"
