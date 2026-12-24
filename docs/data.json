@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T15:24:44.458725+00:00",
-  "count": 7116,
+  "updated_at": "2026-12-24T21:03:29.907919+00:00",
+  "count": 7117,
   "items": [
     {
       "title": "Shake, Rattle & Roll XV (2014)",
@@ -31926,6 +31926,15 @@
       "source": "AniList"
     },
     {
+      "title": "Kiraboshi Dial",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx47396-9xiENlcN91tQ.png",
+      "link": "https://anilist.co/manga/47396",
+      "date": "2026-12-24T18:58:32+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "A Man and His Cat",
       "category": "Manga",
       "rating": null,
@@ -63483,7 +63492,7 @@
       "title": "Gaus Electronics",
       "category": "Asian Drama",
       "rating": null,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/ZlY8J_4c.jpg?v=1",
       "link": "https://mydramalist.com/713645-gaus-electronics",
       "date": null,
       "source": "MyDramaList"
