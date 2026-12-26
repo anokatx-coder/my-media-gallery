@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T04:18:17.612208+00:00",
-  "count": 7122,
+  "updated_at": "2026-12-26T14:42:03.695820+00:00",
+  "count": 7126,
   "items": [
     {
       "title": "Shake, Rattle & Roll XV (2014)",
@@ -31962,6 +31962,42 @@
       "source": "AniList"
     },
     {
+      "title": "Cover My Scars With Your Kiss",
+      "category": "Manga",
+      "rating": 4.0,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx115716-2S20u9vQrkoX.jpg",
+      "link": "https://anilist.co/manga/115716",
+      "date": "2026-12-26T07:38:26+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "Cover My Scars With Your Kiss: sweet time",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx176003-tlyABTFTRbfl.jpg",
+      "link": "https://anilist.co/manga/176003",
+      "date": "2026-12-26T12:56:07+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "The Coffee Shop Owner Knows Nothing About Love",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx155641-euhl8qN9eyKr.jpg",
+      "link": "https://anilist.co/manga/155641",
+      "date": "2026-12-26T13:35:42+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "Slow Starter",
+      "category": "Manga",
+      "rating": 4.0,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx65691-gv2EoZmd1g58.png",
+      "link": "https://anilist.co/manga/65691",
+      "date": "2026-12-26T14:35:53+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "A Man and His Cat",
       "category": "Manga",
       "rating": null,
@@ -62700,7 +62736,7 @@
       "title": "No Touching At All",
       "category": "Asian Drama",
       "rating": 4.0,
-      "cover": "https://i.mydramalist.com/81kVKc.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/9749-no-touching-at-all",
       "date": null,
       "source": "MyDramaList"
