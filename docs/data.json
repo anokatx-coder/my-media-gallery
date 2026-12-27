@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T10:59:27.696798+00:00",
-  "count": 7130,
+  "updated_at": "2026-12-27T17:47:36.052760+00:00",
+  "count": 7131,
   "items": [
     {
       "title": "Shake, Rattle & Roll XV (2014)",
@@ -32016,6 +32016,15 @@
       "source": "AniList"
     },
     {
+      "title": "Hello Again",
+      "category": "Manga",
+      "rating": 4.0,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx86751-AqcqwHiFQZJC.jpg",
+      "link": "https://anilist.co/manga/86751",
+      "date": "2026-12-27T16:06:51+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "A Man and His Cat",
       "category": "Manga",
       "rating": null,
@@ -62466,7 +62475,7 @@
       "title": "Kill Me, Heal Me",
       "category": "Asian Drama",
       "rating": 4.2,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/p2j0nc.jpg?v=1",
       "link": "https://mydramalist.com/10873-kill-me-heal-me",
       "date": null,
       "source": "MyDramaList"
@@ -62718,7 +62727,7 @@
       "title": "My Princess",
       "category": "Asian Drama",
       "rating": 4.5,
-      "cover": "https://i.mydramalist.com/QJXj4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/72-my-princess",
       "date": null,
       "source": "MyDramaList"
@@ -63735,7 +63744,7 @@
       "title": "Love Scout",
       "category": "Asian Drama",
       "rating": null,
-      "cover": "https://i.mydramalist.com/nOJQw6_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/756733-greetings",
       "date": null,
       "source": "MyDramaList"
