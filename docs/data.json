@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T03:59:00.469302+00:00",
-  "count": 7128,
+  "updated_at": "2026-12-27T10:59:27.696798+00:00",
+  "count": 7130,
   "items": [
     {
       "title": "Shake, Rattle & Roll XV (2014)",
@@ -31998,6 +31998,24 @@
       "source": "AniList"
     },
     {
+      "title": "Slow Days",
+      "category": "Manga",
+      "rating": 4.0,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx103233-xq4eAov7VREw.jpg",
+      "link": "https://anilist.co/manga/103233",
+      "date": "2026-12-27T05:39:29+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "Kocchi Muite Waratte",
+      "category": "Manga",
+      "rating": 4.0,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx86020-dqY1c3G2h6Ac.jpg",
+      "link": "https://anilist.co/manga/86020",
+      "date": "2026-12-27T06:14:12+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "A Man and His Cat",
       "category": "Manga",
       "rating": null,
@@ -62448,7 +62466,7 @@
       "title": "Kill Me, Heal Me",
       "category": "Asian Drama",
       "rating": 4.2,
-      "cover": "https://i.mydramalist.com/p2j0nc.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/10873-kill-me-heal-me",
       "date": null,
       "source": "MyDramaList"
