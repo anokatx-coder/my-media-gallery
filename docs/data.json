@@ -1,7 +1,16 @@
 {
-  "updated_at": "2026-12-28T04:24:58.136695+00:00",
-  "count": 7131,
+  "updated_at": "2026-12-28T18:30:35.086702+00:00",
+  "count": 7133,
   "items": [
+    {
+      "title": "Ray Gunn (2026)",
+      "category": "Movie",
+      "rating": 3.5,
+      "cover": "https://a.ltrbxd.com/resized/film-poster/8/4/4/9/1/6/844916-ray-gunn-0-600-0-900-crop.jpg?v=fa18cd163d",
+      "link": "https://letterboxd.com/anokatx/film/ray-gunn/",
+      "date": "2026-12-26T00:00:00+00:00",
+      "source": "Letterboxd"
+    },
     {
       "title": "Shake, Rattle & Roll XV (2014)",
       "category": "Movie",
@@ -81,15 +90,6 @@
       "cover": "https://a.ltrbxd.com/resized/film-poster/3/7/8/2/3/9/378239-pwera-usog-0-600-0-900-crop.jpg?v=f2e554af77",
       "link": "https://letterboxd.com/anokatx/film/pwera-usog/",
       "date": "2026-12-16T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping (2026)",
-      "category": "Movie",
-      "rating": 4.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/1/1/8/2/6/9/2/1182692-the-hunger-games-sunrise-on-the-reaping-0-600-0-900-crop.jpg?v=91001efc76",
-      "link": "https://letterboxd.com/anokatx/film/the-hunger-games-sunrise-on-the-reaping/",
-      "date": "2026-11-22T00:00:00+00:00",
       "source": "Letterboxd"
     },
     {
@@ -16847,7 +16847,7 @@
       "rating": 4.0,
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx160458-Cs6K3cRCS6dW.jpg",
       "link": "https://anilist.co/manga/160458",
-      "date": "2024-07-23T10:35:52+00:00",
+      "date": "2026-12-28T12:02:08+00:00",
       "source": "AniList"
     },
     {
@@ -31503,6 +31503,15 @@
       "source": "AniList"
     },
     {
+      "title": "Too Close to Fall in Love",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx166908-cPy9vZn7LZYk.jpg",
+      "link": "https://anilist.co/manga/166908",
+      "date": "2026-12-28T14:02:57+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "Looking for the Perfect Fit",
       "category": "Manga",
       "rating": 3.5,
@@ -32022,6 +32031,15 @@
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx86751-AqcqwHiFQZJC.jpg",
       "link": "https://anilist.co/manga/86751",
       "date": "2026-12-27T16:06:51+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "Let's Fall In Love In Every Lifetime",
+      "category": "Manga",
+      "rating": 4.0,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx197260-NOtzo7OmJWvm.jpg",
+      "link": "https://anilist.co/manga/197260",
+      "date": "2026-12-28T13:23:22+00:00",
       "source": "AniList"
     },
     {
@@ -44112,15 +44130,6 @@
       "source": "AniList"
     },
     {
-      "title": "Too Close to Fall in Love",
-      "category": "Manga",
-      "rating": null,
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx166908-cPy9vZn7LZYk.jpg",
-      "link": "https://anilist.co/manga/166908",
-      "date": "2026-11-18T08:45:58+00:00",
-      "source": "AniList"
-    },
-    {
       "title": "Satori x Complex",
       "category": "Manga",
       "rating": null,
@@ -44220,6 +44229,15 @@
       "source": "AniList"
     },
     {
+      "title": "Teach Me Dirty Things",
+      "category": "Manga",
+      "rating": null,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx212250-K0I6JsEpRZnw.png",
+      "link": "https://anilist.co/manga/212250",
+      "date": "2026-12-28T11:45:50+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "Glasses With a Chance of Delinquent",
       "category": "Manga",
       "rating": 4.5,
@@ -44243,7 +44261,7 @@
       "rating": null,
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx91824-Tr2JdqBl7v0V.jpg",
       "link": "https://anilist.co/manga/91824",
-      "date": "2024-10-08T13:38:38+00:00",
+      "date": "2026-12-28T12:59:44+00:00",
       "source": "AniList"
     },
     {
@@ -54656,7 +54674,7 @@
       "rating": null,
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx91824-Tr2JdqBl7v0V.jpg",
       "link": "https://anilist.co/manga/91824",
-      "date": "2024-10-08T13:38:38+00:00",
+      "date": "2026-12-28T12:59:44+00:00",
       "source": "AniList"
     },
     {
