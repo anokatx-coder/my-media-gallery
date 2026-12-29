@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T12:01:35.533070+00:00",
-  "count": 7133,
+  "updated_at": "2026-12-29T19:40:56.699699+00:00",
+  "count": 7134,
   "items": [
     {
       "title": "Ray Gunn (2026)",
@@ -32043,6 +32043,15 @@
       "source": "AniList"
     },
     {
+      "title": "Stray Bullet Baby",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx99419-O2viCSM2l9kA.jpg",
+      "link": "https://anilist.co/manga/99419",
+      "date": "2026-12-29T16:11:32+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "A Man and His Cat",
       "category": "Manga",
       "rating": null,
@@ -61845,7 +61854,7 @@
       "title": "Kiseki: Dear to Me",
       "category": "Asian Drama",
       "rating": null,
-      "cover": "https://i.mydramalist.com/RBePrr_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/696341-miracle",
       "date": null,
       "source": "MyDramaList"
@@ -63564,7 +63573,7 @@
       "title": "At a Distance, Spring Is Green",
       "category": "Asian Drama",
       "rating": null,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/2Pxe2_4c.jpg?v=1",
       "link": "https://mydramalist.com/22160-seen-from-a-distance-green-spring",
       "date": null,
       "source": "MyDramaList"
