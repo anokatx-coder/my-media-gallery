@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T19:40:56.699699+00:00",
-  "count": 7134,
+  "updated_at": "2026-12-30T01:11:06.145730+00:00",
+  "count": 7135,
   "items": [
     {
       "title": "Ray Gunn (2026)",
@@ -32052,6 +32052,15 @@
       "source": "AniList"
     },
     {
+      "title": "A Long & Short Love Story",
+      "category": "Manga",
+      "rating": 4.0,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx147852-MUIoMpfg5Zsi.jpg",
+      "link": "https://anilist.co/manga/147852",
+      "date": "2026-12-30T00:47:09+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "A Man and His Cat",
       "category": "Manga",
       "rating": null,
@@ -61854,7 +61863,7 @@
       "title": "Kiseki: Dear to Me",
       "category": "Asian Drama",
       "rating": null,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/RBePrr_4c.jpg?v=1",
       "link": "https://mydramalist.com/696341-miracle",
       "date": null,
       "source": "MyDramaList"
@@ -62016,7 +62025,7 @@
       "title": "Behind Every Star",
       "category": "Asian Drama",
       "rating": 3.8,
-      "cover": "https://i.mydramalist.com/EmQoW_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/700367-survive-as-a-celebrity-manager",
       "date": null,
       "source": "MyDramaList"
