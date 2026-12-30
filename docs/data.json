@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T01:11:06.145730+00:00",
+  "updated_at": "2026-12-30T11:34:06.533435+00:00",
   "count": 7135,
   "items": [
     {
@@ -20775,6 +20775,15 @@
       "source": "AniList"
     },
     {
+      "title": "The Black Cat & the Vampire",
+      "category": "Manga",
+      "rating": 4.0,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx151551-rCmqU4AYNx7H.png",
+      "link": "https://anilist.co/manga/151551",
+      "date": "2026-12-30T01:50:06+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "Kiss Shite Sugar-kun!",
       "category": "Manga",
       "rating": 4.0,
@@ -41403,15 +41412,6 @@
       "source": "AniList"
     },
     {
-      "title": "The Black Cat & the Vampire",
-      "category": "Manga",
-      "rating": null,
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx151551-rCmqU4AYNx7H.png",
-      "link": "https://anilist.co/manga/151551",
-      "date": "2024-06-03T13:40:28+00:00",
-      "source": "AniList"
-    },
-    {
       "title": "Sakamoto Holidays",
       "category": "Manga",
       "rating": null,
@@ -41769,15 +41769,6 @@
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx151059-dtGVIt1YQg9X.jpg",
       "link": "https://anilist.co/manga/151059",
       "date": "2026-01-08T11:43:26+00:00",
-      "source": "AniList"
-    },
-    {
-      "title": "Sahara-sensei to Toki-kun",
-      "category": "Manga",
-      "rating": null,
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx121579-qN5WpsjpmeFY.png",
-      "link": "https://anilist.co/manga/121579",
-      "date": "2026-11-11T06:59:38+00:00",
       "source": "AniList"
     },
     {
@@ -44279,7 +44270,7 @@
       "rating": null,
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx91824-Tr2JdqBl7v0V.jpg",
       "link": "https://anilist.co/manga/91824",
-      "date": "2026-12-28T12:59:44+00:00",
+      "date": "2026-12-30T09:14:05+00:00",
       "source": "AniList"
     },
     {
@@ -54692,7 +54683,7 @@
       "rating": null,
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx91824-Tr2JdqBl7v0V.jpg",
       "link": "https://anilist.co/manga/91824",
-      "date": "2026-12-28T12:59:44+00:00",
+      "date": "2026-12-30T09:14:05+00:00",
       "source": "AniList"
     },
     {
@@ -56627,7 +56618,7 @@
       "rating": null,
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx166239-OPcXEBL4obyk.jpg",
       "link": "https://anilist.co/manga/166239",
-      "date": "2026-12-20T12:29:32+00:00",
+      "date": "2026-12-30T09:16:57+00:00",
       "source": "AniList"
     },
     {
@@ -57609,6 +57600,15 @@
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx149828-qheZwzFql764.jpg",
       "link": "https://anilist.co/manga/149828",
       "date": "2025-04-24T11:08:45+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "Sahara-sensei to Toki-kun",
+      "category": "Manga",
+      "rating": null,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx121579-qN5WpsjpmeFY.png",
+      "link": "https://anilist.co/manga/121579",
+      "date": "2026-12-30T09:29:07+00:00",
       "source": "AniList"
     },
     {
@@ -62025,7 +62025,7 @@
       "title": "Behind Every Star",
       "category": "Asian Drama",
       "rating": 3.8,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/EmQoW_4c.jpg?v=1",
       "link": "https://mydramalist.com/700367-survive-as-a-celebrity-manager",
       "date": null,
       "source": "MyDramaList"
