@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T00:54:10.846934+00:00",
-  "count": 7137,
+  "updated_at": "2026-12-31T11:55:33.748882+00:00",
+  "count": 7138,
   "items": [
     {
       "title": "Ray Gunn (2026)",
@@ -366,7 +366,7 @@
       "title": "In the Mood for Love (2000)",
       "category": "Movie",
       "rating": 5.0,
-      "cover": "https://image.tmdb.org/t/p/w500/8BgGbbWiLNhPtkMkN0gGTnbtvBv.jpg",
+      "cover": "https://image.tmdb.org/t/p/w500/iYypPT4bhqXfq1b6EnmxvRt6b2Y.jpg",
       "link": "https://boxd.it/6a1DBb",
       "date": "2024-03-29T00:00:00+00:00",
       "source": "Letterboxd (export)"
@@ -1167,7 +1167,7 @@
       "title": "Death of a Unicorn (2025)",
       "category": "Movie",
       "rating": 3.0,
-      "cover": "https://image.tmdb.org/t/p/w500/xWlF2i51zUq7BUq4iJte1g9NyIM.jpg",
+      "cover": "https://image.tmdb.org/t/p/w500/dPiWc9NwBK6ympkmH2xtFGDTT14.jpg",
       "link": "https://boxd.it/bLU7aZ",
       "date": "2025-11-17T00:00:00+00:00",
       "source": "Letterboxd (export)"
@@ -31971,6 +31971,15 @@
       "source": "AniList"
     },
     {
+      "title": "Good Hair & Bad Habits",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx197255-Swh1WbCfmBmo.jpg",
+      "link": "https://anilist.co/manga/197255",
+      "date": "2026-12-31T02:25:47+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "Ouji-sama no Riyuu",
       "category": "Manga",
       "rating": 3.5,
@@ -43757,7 +43766,7 @@
       "rating": null,
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx212512-iSPMNLGdamWk.jpg",
       "link": "https://anilist.co/manga/212512",
-      "date": "2026-05-30T12:35:35+00:00",
+      "date": "2026-12-31T05:12:23+00:00",
       "source": "AniList"
     },
     {
@@ -44217,15 +44226,6 @@
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx174692-S7QFdD2Z01Fa.jpg",
       "link": "https://anilist.co/manga/174692",
       "date": "2026-12-22T07:28:09+00:00",
-      "source": "AniList"
-    },
-    {
-      "title": "Good Hair & Bad Habits",
-      "category": "Manga",
-      "rating": null,
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx197255-Swh1WbCfmBmo.jpg",
-      "link": "https://anilist.co/manga/197255",
-      "date": "2026-12-25T09:21:31+00:00",
       "source": "AniList"
     },
     {
@@ -56870,7 +56870,7 @@
       "rating": null,
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx140269-DDlCVjMp7jVK.jpg",
       "link": "https://anilist.co/manga/140269",
-      "date": "2025-10-24T11:13:08+00:00",
+      "date": "2026-12-31T05:17:51+00:00",
       "source": "AniList"
     },
     {
@@ -63089,6 +63089,15 @@
       "rating": 4.5,
       "cover": "https://i.mydramalist.com/B5OKq_4c.jpg?v=1",
       "link": "https://mydramalist.com/58651-run-on",
+      "date": null,
+      "source": "MyDramaList"
+    },
+    {
+      "title": "School Trip: Joined a Group I'm Not Close to Season 2 - After Story",
+      "category": "Asian Drama",
+      "rating": 4.0,
+      "cover": "https://i.mydramalist.com/oneg3Y_4c.jpg?v=1",
+      "link": "https://mydramalist.com/853256-school-trip-joined-a-group-i-m-not-close-to-season-2-after-story",
       "date": null,
       "source": "MyDramaList"
     },
