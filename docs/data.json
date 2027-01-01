@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T12:08:09.604677+00:00",
-  "count": 7141,
+  "updated_at": "2027-01-01T22:00:17.062466+00:00",
+  "count": 7142,
   "items": [
     {
       "title": "Ray Gunn (2026)",
@@ -32115,6 +32115,15 @@
       "source": "AniList"
     },
     {
+      "title": "The Quiet Life of a Professor and His Butler",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx80065-O03qknLVH0JT.png",
+      "link": "https://anilist.co/manga/80065",
+      "date": "2027-01-01T13:54:33+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "A Man and His Cat",
       "category": "Manga",
       "rating": null,
@@ -44061,7 +44070,7 @@
       "title": "My Beloved Sora",
       "category": "Manga",
       "rating": null,
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx215665-TbCxksejjH1t.jpg",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx215665-lh6NUMYOwnis.jpg",
       "link": "https://anilist.co/manga/215665",
       "date": "2026-10-17T13:25:25+00:00",
       "source": "AniList"
@@ -62331,7 +62340,7 @@
       "title": "Doctor Slump",
       "category": "Asian Drama",
       "rating": 4.5,
-      "cover": "https://i.mydramalist.com/d0YzR5_4c.jpg?v=1",
+      "cover": "",
       "link": "https://mydramalist.com/744311-doctor-slump",
       "date": null,
       "source": "MyDramaList"
