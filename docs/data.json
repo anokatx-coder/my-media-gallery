@@ -1,7 +1,25 @@
 {
-  "updated_at": "2027-01-01T22:00:17.062466+00:00",
-  "count": 7142,
+  "updated_at": "2027-01-02T04:37:38.545572+00:00",
+  "count": 7144,
   "items": [
+    {
+      "title": "Obsession (2025)",
+      "category": "Movie",
+      "rating": 4.0,
+      "cover": "https://a.ltrbxd.com/resized/film-poster/1/2/3/4/4/7/2/1234472-obsession-2025-2-0-600-0-900-crop.jpg?v=cff6fc00b6",
+      "link": "https://letterboxd.com/anokatx/film/obsession-2025/",
+      "date": "2027-01-02T00:00:00+00:00",
+      "source": "Letterboxd"
+    },
+    {
+      "title": "Proxies (2026)",
+      "category": "Movie",
+      "rating": 3.5,
+      "cover": "https://a.ltrbxd.com/resized/film-poster/1/4/9/1/2/8/5/1491285-proxies-2026-0-600-0-900-crop.jpg?v=1fc91b59b1",
+      "link": "https://letterboxd.com/anokatx/film/proxies-2026/",
+      "date": "2026-12-31T00:00:00+00:00",
+      "source": "Letterboxd"
+    },
     {
       "title": "Ray Gunn (2026)",
       "category": "Movie",
@@ -71,24 +89,6 @@
       "rating": 3.0,
       "cover": "https://a.ltrbxd.com/resized/film-poster/3/6/4/0/5/8/364058-seclusion-0-600-0-900-crop.jpg?v=41062a1c20",
       "link": "https://letterboxd.com/anokatx/film/seklusyon/",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Clarita (2019)",
-      "category": "Movie",
-      "rating": 3.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/5/3/5/4/4/9/535449-clarita-0-600-0-900-crop.jpg?v=a4bc9672df",
-      "link": "https://letterboxd.com/anokatx/film/clarita/",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "Letterboxd"
-    },
-    {
-      "title": "Pwera Usog (2017)",
-      "category": "Movie",
-      "rating": 3.0,
-      "cover": "https://a.ltrbxd.com/resized/film-poster/3/7/8/2/3/9/378239-pwera-usog-0-600-0-900-crop.jpg?v=f2e554af77",
-      "link": "https://letterboxd.com/anokatx/film/pwera-usog/",
       "date": "2026-12-16T00:00:00+00:00",
       "source": "Letterboxd"
     },
@@ -32124,6 +32124,24 @@
       "source": "AniList"
     },
     {
+      "title": "An Even More Beautiful Lie",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx54268-wdBzwgDJVzKC.jpg",
+      "link": "https://anilist.co/manga/54268",
+      "date": "2027-01-01T22:41:48+00:00",
+      "source": "AniList"
+    },
+    {
+      "title": "The Killer",
+      "category": "Manga",
+      "rating": 3.5,
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx88974-VZVfnCgVBkz3.jpg",
+      "link": "https://anilist.co/manga/88974",
+      "date": "2027-01-01T23:12:42+00:00",
+      "source": "AniList"
+    },
+    {
       "title": "A Man and His Cat",
       "category": "Manga",
       "rating": null,
@@ -62340,7 +62358,7 @@
       "title": "Doctor Slump",
       "category": "Asian Drama",
       "rating": 4.5,
-      "cover": "",
+      "cover": "https://i.mydramalist.com/d0YzR5_4c.jpg?v=1",
       "link": "https://mydramalist.com/744311-doctor-slump",
       "date": null,
       "source": "MyDramaList"
